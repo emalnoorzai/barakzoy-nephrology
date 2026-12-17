@@ -1,11 +1,10 @@
 /* =========================================================
-   BARAKZOY NEPHROLOGY — 2.5D INTERACTIVE SHOWCASE ENGINE
-   Synchronized theme morphing · Swipe/Drag/Keys · Parallax
+   BARAKZOY NEPHROLOGY — FAST 2.5D SHOWCASE ENGINE
+   Prioritized Slide-1 load · Deferred preloading · 60fps
    ========================================================= */
 
 const WEB3FORMS_ACCESS_KEY = "93906356-d140-4887-b55a-02d0bb27b6b1";
 
-// Slide Data & Matching Warm Palettes
 const SLIDES = [
   {
     id: "ckd",
@@ -119,7 +118,6 @@ const SLIDES = [
   }
 ];
 
-// Slide-specific inline SVG floating accents (zero halos, strictly matched per item)
 function buildFloatingAccents(theme, accent) {
   const configs = {
     ckd: {
@@ -176,7 +174,6 @@ function buildFloatingAccents(theme, accent) {
   return configs[theme] || configs.ckd;
 }
 
-// Graceful inline SVG emblem if a cutout image file is missing
 function createFallbackSVG(accent) {
   return `<svg viewBox="0 0 220 220" width="220" height="220" fill="none" aria-hidden="true">
     <circle cx="110" cy="110" r="86" stroke="${accent}" stroke-width="2" stroke-dasharray="6 8" stroke-opacity="0.55"/>
@@ -185,12 +182,10 @@ function createFallbackSVG(accent) {
   </svg>`;
 }
 
-// State
 let activeIndex = 0;
 let isAnimating = false;
 const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// DOM Refs
 const heroStage = document.getElementById("hero");
 const oversizedWord = document.getElementById("oversizedWord");
 const heroSubjectImg = document.getElementById("heroSubjectImg");
@@ -213,20 +208,11 @@ const quickPreviewList = document.getElementById("quickPreviewList");
 const thumbAvatars = document.getElementById("thumbAvatars");
 const catalogGrid = document.getElementById("catalogGrid");
 
-// Year
 document.getElementById("yearSpan").textContent = new Date().getFullYear();
 
-// Build UI Lists & Catalog Grid
 function buildControlsAndCatalog() {
   counterTotal.textContent = String(SLIDES.length).padStart(2, "0");
 
-  // Preload all cutout images for seamless zero-blink transitions
-  SLIDES.forEach(slide => {
-    const pre = new Image();
-    pre.src = slide.heroImg;
-  });
-
-  // Right Quick-Preview List
   quickPreviewList.innerHTML = SLIDES.map((s, i) => `
     <li>
       <button class="${i === 0 ? "active" : ""}" data-slide="${i}" onclick="goToSlide(${i})">
@@ -236,19 +222,18 @@ function buildControlsAndCatalog() {
     </li>
   `).join("");
 
-  // Bottom Circular Thumbnail Selectors
+  // Lazy-load thumbnails 2–5 so Slide 1 gets 100% of startup bandwidth
   thumbAvatars.innerHTML = SLIDES.map((s, i) => `
     <button class="thumb-btn ${i === 0 ? "active" : ""}" data-slide="${i}" onclick="goToSlide(${i})" aria-label="Show ${s.shortName}">
-      <img src="${s.heroImg}" alt="" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
+      <img src="${s.heroImg}" alt="" loading="${i === 0 ? "eager" : "lazy"}" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
       <span class="thumb-fallback" style="display:none;">${s.index}</span>
     </button>
   `).join("");
 
-  // Below-the-Fold Color-Blocked Showcase Cards
   catalogGrid.innerHTML = SLIDES.map((s, i) => `
     <article class="cat-card" style="background: linear-gradient(155deg, ${s.primary} 0%, ${s.secondary} 100%);">
       <div class="cat-cutout-wrap">
-        <img src="${s.heroImg}" alt="${s.shortName}" onerror="this.style.opacity='0';" />
+        <img src="${s.heroImg}" alt="${s.shortName}" loading="lazy" decoding="async" onerror="this.style.opacity='0';" />
       </div>
       <div class="cat-idx">${s.eyebrow}</div>
       <h3>${s.shortName}</h3>
@@ -259,7 +244,6 @@ function buildControlsAndCatalog() {
   `).join("");
 }
 
-// Render Slide Floating Elements
 function renderFloatingLayers(slide, isInitial = false) {
   const data = buildFloatingAccents(slide.accentTheme, slide.accent);
   const renderItems = list => list.map(item => `
@@ -289,7 +273,6 @@ function renderFloatingLayers(slide, isInitial = false) {
   }
 }
 
-// Apply Theme CSS Vars
 function applyTheme(slide) {
   const root = document.documentElement;
   root.style.setProperty("--theme-primary", slide.primary);
@@ -303,7 +286,6 @@ function applyTheme(slide) {
   }
 }
 
-// Hero Image Graceful Missing-File Handling
 heroSubjectImg.addEventListener("error", () => {
   const s = SLIDES[activeIndex];
   heroSubjectImg.style.display = "none";
@@ -315,7 +297,6 @@ heroSubjectImg.addEventListener("load", () => {
   heroSubjectFallback.style.display = "none";
 });
 
-// Synchronized Slide Transition
 function goToSlide(targetIdx) {
   const nextIdx = (targetIdx + SLIDES.length) % SLIDES.length;
   if (nextIdx === activeIndex || isAnimating) return;
@@ -325,23 +306,20 @@ function goToSlide(targetIdx) {
   const exitCls = direction === "next" ? "is-exiting-next" : "is-exiting-prev";
   const slide = SLIDES[nextIdx];
 
-  // Update theme immediately for simultaneous morph
   applyTheme(slide);
 
-  // Sync active indicators
   document.querySelectorAll("#quickPreviewList button").forEach((b, i) => b.classList.toggle("active", i === nextIdx));
   document.querySelectorAll("#thumbAvatars .thumb-btn").forEach((b, i) => b.classList.toggle("active", i === nextIdx));
   counterCurrent.textContent = slide.index;
   progressFill.style.width = `${((nextIdx + 1) / SLIDES.length) * 100}%`;
 
-  // Trigger exits across Word, Subject, Floaters & Left Info Panel
   oversizedWord.classList.add(exitCls);
   heroSubjectImg.classList.add(exitCls);
   leftPanel.classList.add("is-updating");
   floatBgLayer.querySelectorAll(".float-item").forEach(el => el.classList.add("is-leaving"));
   floatFgLayer.querySelectorAll(".float-item").forEach(el => el.classList.add("is-leaving"));
 
-  const swapDelay = prefersReduced ? 100 : 340;
+  const swapDelay = prefersReduced ? 100 : 320;
 
   setTimeout(() => {
     activeIndex = nextIdx;
@@ -370,7 +348,7 @@ function goToSlide(targetIdx) {
 
     setTimeout(() => {
       isAnimating = false;
-    }, prefersReduced ? 120 : 420);
+    }, prefersReduced ? 100 : 400);
   }, swapDelay);
 }
 
@@ -383,7 +361,6 @@ function openActiveSlideBooking() {
   openBookingModal(SLIDES[activeIndex].shortName);
 }
 
-// Navigation Arrows & Keyboard Left/Right
 document.getElementById("prevBtn").addEventListener("click", () => goToSlide(activeIndex - 1));
 document.getElementById("nextBtn").addEventListener("click", () => goToSlide(activeIndex + 1));
 
@@ -400,7 +377,6 @@ window.addEventListener("keydown", e => {
   if (e.key === "ArrowLeft") goToSlide(activeIndex - 1);
 });
 
-// Desktop Click-and-Drag & Mobile Touch Swiping
 let startX = null;
 let startY = null;
 let dragActive = false;
@@ -426,7 +402,6 @@ window.addEventListener("pointerup", e => {
   }
 });
 
-// Smooth Mouse-Move Depth Parallax (60fps rAF)
 const wordParallax = document.getElementById("wordParallax");
 const subjectParallax = document.getElementById("subjectParallax");
 let targetPX = 0, targetPY = 0, currPX = 0, currPY = 0;
@@ -454,7 +429,6 @@ if (!prefersReduced) {
   requestAnimationFrame(updateParallax);
 }
 
-// Sticky Navbar scroll state & Mobile Drawer
 const navbar = document.getElementById("navbar");
 window.addEventListener("scroll", () => {
   navbar.classList.toggle("scrolled", window.scrollY > 48);
@@ -473,14 +447,13 @@ navLinks.querySelectorAll("a").forEach(a => {
   });
 });
 
-// Accessible Text Size Toggle
 function toggleFontSize() {
   document.documentElement.classList.toggle("large-text");
   const btn = document.getElementById("fontToggleBtn");
   btn.textContent = document.documentElement.classList.contains("large-text") ? "A-" : "A+";
 }
 
-// 4-Language Switcher (EN / ES / FR / Persian with RTL)
+// 4-Language Switcher (EN / ES / FR / Persian)
 const originalI18n = {};
 const I18N_MAP = {
   es: {
@@ -582,7 +555,6 @@ function changeSiteLanguage(lang, btn) {
   });
 }
 
-// Patient Guide Tabs
 function switchTab(id, btn) {
   document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
   document.querySelectorAll(".tab-pill").forEach(b => {
@@ -594,7 +566,6 @@ function switchTab(id, btn) {
   btn.setAttribute("aria-selected", "true");
 }
 
-// Modals
 function openBookingModal(reason = "") {
   if (reason) document.getElementById("bReason").value = reason;
   document.getElementById("bookingModal").classList.add("open");
@@ -617,7 +588,6 @@ function openLegalModal(type) {
   document.getElementById("legalModal").classList.add("open");
 }
 
-// Web3Forms Submissions -> BarakzoyNephrology@gmail.com
 async function handleBookingSubmit(e) {
   e.preventDefault();
   const btn = document.getElementById("bookingSubmitBtn");
@@ -702,15 +672,59 @@ async function handleContactSubmit(e) {
   btn.textContent = "Send Message to Office";
 }
 
-// Init
+// Fast Init + Deferred Background Asset Preloading
 window.addEventListener("DOMContentLoaded", () => {
   buildControlsAndCatalog();
   applyTheme(SLIDES[0]);
   renderFloatingLayers(SLIDES[0], true);
 
-  // Smooth preloader dismiss
   const preloader = document.getElementById("preloader");
-  setTimeout(() => {
+  let dismissed = false;
+  const dismissPreloader = () => {
+    if (dismissed) return;
+    dismissed = true;
     preloader.classList.add("hidden");
-  }, prefersReduced ? 350 : 1250);
+  };
+
+  if (heroSubjectImg.complete) {
+    setTimeout(dismissPreloader, 180);
+  } else {
+    heroSubjectImg.addEventListener("load", dismissPreloader, { once: true });
+    heroSubjectImg.addEventListener("error", dismissPreloader, { once: true });
+    setTimeout(dismissPreloader, 450);
+  }
+});
+
+// Quietly warm slides 2–5 and ambient video ONLY after initial page load completes
+window.addEventListener("load", () => {
+  const warmNextSlides = () => {
+    SLIDES.slice(1).forEach((slide, idx) => {
+      setTimeout(() => {
+        const img = new Image();
+        img.decoding = "async";
+        img.src = slide.heroImg;
+      }, (idx + 1) * 350);
+    });
+  };
+
+  if ("requestIdleCallback" in window) {
+    requestIdleCallback(warmNextSlides, { timeout: 1500 });
+  } else {
+    setTimeout(warmNextSlides, 700);
+  }
+
+  // Defer ambient video so it never blocks first paint (skip on mobile/Save-Data)
+  const saveData = navigator.connection && navigator.connection.saveData;
+  if (heroAmbientVideo && !saveData && !prefersReduced && window.innerWidth > 900) {
+    setTimeout(() => {
+      const source = heroAmbientVideo.querySelector("source");
+      if (source && source.dataset.src) {
+        source.src = source.dataset.src;
+        heroAmbientVideo.load();
+        heroAmbientVideo.play().then(() => {
+          heroAmbientVideo.classList.add("is-ready");
+        }).catch(() => {});
+      }
+    }, 1400);
+  }
 });
