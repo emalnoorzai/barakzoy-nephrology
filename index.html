@@ -6,6 +6,7 @@
   <title>Barakzoy Nephrology | Dr. Ahmad S. Barakzoy, M.D., FASN — Orange Park, FL</title>
   <meta name="description" content="Warm, board-certified nephrology and hypertension care for adults and senior residents in Orange Park, Fleming Island, and Jacksonville, FL. Call (904) 579-3578." />
   <meta name="robots" content="index, follow" />
+  <link rel="preload" as="image" href="assets/item-01-ckd-hero.png" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -39,7 +40,7 @@
 </head>
 <body>
 
-  <!-- Smooth Preloader Intro -->
+  <!-- Fast Preloader Intro (Dismisses as soon as Slide 1 is ready) -->
   <div class="preloader" id="preloader" aria-label="Loading Barakzoy Nephrology">
     <div class="preloader-orbs" aria-hidden="true">
       <span class="p-orb p-orb-1"></span>
@@ -103,10 +104,10 @@
   <main>
     <section class="hero-stage" id="hero" aria-roledescription="carousel" aria-label="Nephrology Specialties Showcase">
 
-      <!-- Layer 1: Morphing Warm Gradient Background + Ambient Glow (+ optional soft video texture on Slide 01) -->
+      <!-- Layer 1: Morphing Warm Gradient Background + Atmospheric Glow (Video deferred for speed) -->
       <div class="layer-bg" aria-hidden="true">
-        <video class="hero-ambient-video" id="heroAmbientVideo" autoplay muted loop playsinline poster="assets/images/orange-park-office.png">
-          <source src="assets/videos/kidney-bg.mp4" type="video/mp4" />
+        <video class="hero-ambient-video" id="heroAmbientVideo" muted loop playsinline preload="none">
+          <source data-src="assets/videos/kidney-bg.mp4" type="video/mp4" />
         </video>
         <div class="bg-radial-base"></div>
         <div class="bg-glow-orb bg-glow-primary"></div>
@@ -134,6 +135,8 @@
               class="hero-subject-img"
               src="assets/item-01-ckd-hero.png"
               alt="Chronic Kidney Disease care sculptural illustration"
+              fetchpriority="high"
+              decoding="async"
               draggable="false"
             />
             <div class="hero-subject-fallback" id="heroSubjectFallback" aria-hidden="true"></div>
@@ -172,7 +175,7 @@
             </div>
           </div>
 
-          <!-- Center Open Stage Spacer (Exposes Hero Cutout & Keyword) -->
+          <!-- Center Open Stage Spacer -->
           <div class="center-spacer" aria-hidden="true"></div>
 
           <!-- Right Translucent Glassmorphism Quick-Preview Panel -->
@@ -212,7 +215,7 @@
     </section>
 
     <!-- =====================================================
-         SECTION A: COLOR-BLOCKED SHOWCASE / CATALOG GRID
+         SECTION A: SHOWCASE / CATALOG GRID (MATCHING ATMOSPHERIC BG)
          ===================================================== -->
     <section class="section-catalog" id="catalog">
       <div class="marquee-backdrop" aria-hidden="true">
@@ -224,7 +227,7 @@
 
       <div class="section-wrap">
         <div class="section-head text-center">
-          <span class="eyebrow-warm" data-i18n="cat_eyebrow">Our Specialties</span>
+          <span class="eyebrow-gold" data-i18n="cat_eyebrow">Our Specialties</span>
           <h2 data-i18n="cat_title">Dedicated Kidney &amp; Blood Pressure Care</h2>
           <p data-i18n="cat_sub">Select any area of care below to explore it on the interactive showcase stage above.</p>
         </div>
@@ -263,6 +266,8 @@
               <img
                 src="assets/images/dr-barakzoy.jpeg"
                 alt="Dr. Ahmad S. Barakzoy, M.D., FASN"
+                loading="lazy"
+                decoding="async"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
               />
               <div class="portrait-fallback" style="display:none;">
@@ -315,7 +320,7 @@
     <section class="section-essentials" id="forms">
       <div class="section-wrap">
         <div class="section-head text-center">
-          <span class="eyebrow-warm" data-i18n="forms_eyebrow">Simple Visit Prep</span>
+          <span class="eyebrow-gold" data-i18n="forms_eyebrow">Simple Visit Prep</span>
           <h2 data-i18n="forms_title">Patient Guide, Insurance &amp; Forms</h2>
           <p data-i18n="forms_sub">Clear visit details and all nine downloadable Microsoft Word forms ready before you arrive.</p>
         </div>
@@ -329,18 +334,18 @@
 
         <div class="tab-panel active" id="tab-visit">
           <div class="warm-two-col">
-            <div class="linen-card">
+            <div class="glass-card">
               <h3>What to Bring to Your Visit</h3>
-              <ul class="linen-list">
+              <ul class="glass-list">
                 <li><strong>Photo ID &amp; Insurance Cards:</strong> Current driver's license or passport plus primary and secondary insurance cards.</li>
                 <li><strong>Medication Bottles or List:</strong> All prescriptions, over-the-counter medicines, and daily vitamins.</li>
                 <li><strong>Recent Labs &amp; Imaging:</strong> Blood work (creatinine/eGFR), urinalysis, or kidney ultrasound results if done elsewhere.</li>
                 <li><strong>Arrive 15 Minutes Early:</strong> Plenty of calm time for check-in at our ground-level Orange Park suite.</li>
               </ul>
             </div>
-            <div class="linen-card">
+            <div class="glass-card">
               <h3>Referrals &amp; 24-Hour Policy</h3>
-              <ul class="linen-list">
+              <ul class="glass-list">
                 <li><strong>Specialist Referrals:</strong> Traditional Medicare and most PPO plans need no referral. HMO &amp; Tricare Prime referrals should be faxed to <strong>(904) 375-8568</strong>.</li>
                 <li><strong>Visit Lengths:</strong> New patient consultations last 30–45 minutes; follow-ups take 15–20 minutes.</li>
                 <li><strong>24-Hour Cancellation Notice:</strong> Call <strong>(904) 579-3578</strong> at least 24 hours ahead. Missed visits incur a $25 fee (established) or $100 fee (new patients).</li>
@@ -352,17 +357,17 @@
 
         <div class="tab-panel" id="tab-insurance">
           <div class="warm-two-col">
-            <div class="linen-card">
+            <div class="glass-card">
               <h3>Accepted Insurance Plans</h3>
-              <ul class="linen-list">
+              <ul class="glass-list">
                 <li><strong>Medicare &amp; Advantage:</strong> Traditional Medicare Part B, Humana, UnitedHealthcare, Aetna, BlueCross BlueShield, WellCare &amp; Devoted Health.</li>
                 <li><strong>Medicaid Plans:</strong> Florida Medicaid and participating Medicaid Managed Care plans.</li>
                 <li><strong>Commercial &amp; Military:</strong> Florida Blue (BCBS), Aetna, Cigna, UnitedHealthcare, UMR, Ambetter, AvMed &amp; Tricare.</li>
               </ul>
             </div>
-            <div class="linen-card">
+            <div class="glass-card">
               <h3>Billing &amp; Good Faith Estimate</h3>
-              <ul class="linen-list">
+              <ul class="glass-list">
                 <li><strong>Payments:</strong> Copays and deductibles are due at check-in. We accept cards, HSA/FSA, personal checks, and cash.</li>
                 <li><strong>Self-Pay &amp; No Surprises Act:</strong> Discounted self-pay rates and written Good Faith Estimates are available prior to scheduled care.</li>
                 <li><strong>Billing Desk:</strong> Call <strong>(904) 579-3578</strong> (Mon–Thu, 8 AM – 5 PM) or email <strong>BarakzoyNephrology@gmail.com</strong>.</li>
@@ -373,15 +378,15 @@
 
         <div class="tab-panel" id="tab-faq">
           <div class="faq-stack">
-            <details class="warm-details" open>
+            <details class="glass-details" open>
               <summary>Are you accepting new patients and senior residence referrals?</summary>
               <p>Yes. Dr. Barakzoy welcomes new adult patients, families, and referrals from primary care doctors and senior living communities. Facilities may fax demographics, insurance, and recent CMP/CBC/urinalysis labs to <strong>(904) 375-8568</strong>.</p>
             </details>
-            <details class="warm-details">
+            <details class="glass-details">
               <summary>What does a low eGFR or protein in urine mean?</summary>
               <p>eGFR estimates kidney filtering capacity. Dr. Barakzoy evaluates your eGFR trend alongside urine protein and blood pressure so you leave with clear, calm answers and a protective plan.</p>
             </details>
-            <details class="warm-details">
+            <details class="glass-details">
               <summary>How do I request refills or medical records?</summary>
               <p>Ask your pharmacy to send an electronic refill request or message us via the eCW Patient Portal. For records, download Form #7 below and fax it to <strong>(904) 375-8568</strong>.</p>
             </details>
@@ -421,7 +426,7 @@
       </div>
     </section>
 
-    <!-- Contact & Location Split -->
+    <!-- Contact & Location Split (Matching Hero Atmospheric Background) -->
     <section class="section-contact" id="contact">
       <div class="section-wrap">
         <div class="contact-grid">
@@ -430,10 +435,12 @@
               src="assets/images/orange-park-office.png"
               alt="Barakzoy Nephrology Orange Park Clinic Exterior"
               class="clinic-photo"
+              loading="lazy"
+              decoding="async"
               onerror="this.style.display='none';"
             />
             <div class="clinic-body">
-              <span class="pill-sage-light">Orange Park, Florida</span>
+              <span class="pill-sage-dark">Orange Park, Florida</span>
               <h3>2035 Professional Center Drive, Suite A</h3>
               <p class="clinic-city">Orange Park, FL 32073 · Ground-Level Wheelchair Access</p>
               <ul class="clinic-meta">
@@ -459,7 +466,7 @@
           </div>
 
           <div class="contact-form-card">
-            <span class="eyebrow-warm">Direct Message</span>
+            <span class="eyebrow-gold">Direct Message</span>
             <h3 data-i18n="form_heading">Send Our Office a Note</h3>
             <p class="form-sub">Questions about insurance, directions, or senior residence referrals? Our front desk receives messages directly via email.</p>
 
@@ -545,7 +552,7 @@
   <div class="modal-backdrop" id="bookingModal" onclick="closeModal('bookingModal', event)">
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
       <button class="modal-close" onclick="closeModal('bookingModal', event, true)" aria-label="Close modal">×</button>
-      <span class="eyebrow-warm">Schedule a Consultation</span>
+      <span class="eyebrow-gold">Schedule a Consultation</span>
       <h3 id="bookingModalTitle">Request an Appointment</h3>
       <p class="modal-sub">Call <a href="tel:9045793578"><strong>(904) 579-3578</strong></a> (Mon–Thu, 8 AM–5 PM) or send your request straight to our scheduling desk.</p>
       <form id="bookingForm" onsubmit="handleBookingSubmit(event)">
