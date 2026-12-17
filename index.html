@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Barakzoy Nephrology | Dr. Ahmad S. Barakzoy, M.D., FASN — Orange Park, FL</title>
-  <meta name="description" content="Compassionate, board-certified kidney and blood pressure care in Orange Park & Jacksonville, FL. Dr. Ahmad S. Barakzoy, M.D., FASN. Call (904) 579-3578." />
+  <meta name="description" content="Warm, board-certified nephrology and hypertension care for adults and senior residents in Orange Park, Fleming Island, and Jacksonville, FL. Call (904) 579-3578." />
   <meta name="robots" content="index, follow" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 
   <script type="application/ld+json">
@@ -39,583 +39,542 @@
 </head>
 <body>
 
-  <!-- Top Utility, Large-Text & 4-Language Bar -->
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <div class="top-bar-left">
-        <span data-i18n="top_hours"><strong>Clinic Hours:</strong> Mon–Thu 8:00 AM – 5:00 PM (Fri–Sun Closed)</span>
-        <span class="divider">•</span>
-        <span>2035 Professional Center Dr., Suite A, Orange Park, FL</span>
-      </div>
-      <div class="top-bar-right">
-        <a href="tel:9045793578" class="top-phone">
-          <strong data-i18n="top_call">Call: (904) 579-3578</strong>
-        </a>
+  <!-- Smooth Preloader Intro -->
+  <div class="preloader" id="preloader" aria-label="Loading Barakzoy Nephrology">
+    <div class="preloader-orbs" aria-hidden="true">
+      <span class="p-orb p-orb-1"></span>
+      <span class="p-orb p-orb-2"></span>
+      <span class="p-orb p-orb-3"></span>
+    </div>
+    <div class="preloader-inner">
+      <div class="preloader-emblem">BN</div>
+      <div class="preloader-brand">Barakzoy Nephrology</div>
+      <p class="preloader-tag">Unhurried Kidney &amp; Blood Pressure Care</p>
+      <div class="preloader-line"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Minimal Fixed Top Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="Barakzoy Nephrology Home">
+        <span class="brand-emblem" aria-hidden="true">BN</span>
+        <span class="brand-text">
+          <span class="brand-title">Barakzoy Nephrology</span>
+          <span class="brand-sub">Ahmad S. Barakzoy, M.D., FASN</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-link active" data-i18n="nav_showcase">Showcase</a>
+        <a href="#catalog" class="nav-link" data-i18n="nav_catalog">Specialties</a>
+        <a href="#physician" class="nav-link" data-i18n="nav_physician">Dr. Barakzoy</a>
+        <a href="#forms" class="nav-link" data-i18n="nav_forms">Forms &amp; Guide</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
         <div class="lang-switcher" role="group" aria-label="Select Language">
           <button class="lang-btn active" data-lang="en" onclick="changeSiteLanguage('en', this)">EN</button>
           <button class="lang-btn" data-lang="es" onclick="changeSiteLanguage('es', this)">ES</button>
           <button class="lang-btn" data-lang="fr" onclick="changeSiteLanguage('fr', this)">FR</button>
           <button class="lang-btn" data-lang="fa" onclick="changeSiteLanguage('fa', this)">فارسی</button>
         </div>
-        <button class="a11y-btn" id="fontToggleBtn" onclick="toggleFontSize()" title="Increase Text Size">A+ Larger Text</button>
-        <a href="#portal" class="portal-pill" data-i18n="top_portal">Patient Portal</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Language Notice Banner -->
-  <div class="lang-guide-banner" id="langBanner" style="display:none;">
-    <div class="container lang-banner-inner">
-      <p id="langBannerText"></p>
-      <button class="lang-close-btn" onclick="changeSiteLanguage('en', document.querySelector('.lang-btn[data-lang=en]'))">English</button>
-    </div>
-  </div>
-
-  <!-- Clean, Uncluttered Navigation -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#home" class="brand">
-        <div class="brand-emblem" aria-hidden="true">BN</div>
-        <div class="brand-text">
-          <span class="brand-title">Barakzoy Nephrology</span>
-          <span class="brand-sub">Dr. Ahmad S. Barakzoy, M.D., FASN</span>
-        </div>
-      </a>
-
-      <nav class="nav-links" id="navLinks">
-        <a href="#home" class="nav-link active" data-i18n="nav_home">Home</a>
-        <a href="#physician" class="nav-link" data-i18n="nav_physician">Dr. Barakzoy</a>
-        <a href="#services" class="nav-link" data-i18n="nav_services">Care &amp; Services</a>
-        <a href="#new-patients" class="nav-link" data-i18n="nav_patients">New Patients &amp; Insurance</a>
-        <a href="#forms" class="nav-link" data-i18n="nav_forms">Patient Forms</a>
-        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact &amp; Location</a>
-      </nav>
-
-      <div class="nav-actions">
-        <button class="btn btn-sage" onclick="openBookingModal()" data-i18n="btn_book">Book Appointment</button>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu">
+        <button class="a11y-btn" id="fontToggleBtn" onclick="toggleFontSize()" title="Increase Text Size">A+</button>
+        <button class="btn-nav-cta" onclick="openBookingModal()" data-i18n="nav_cta">Book Visit</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- 1. WARM HERO SECTION WITH BACKGROUND 3D KIDNEY VIDEO -->
-  <section class="hero-video-section" id="home">
-    <video class="hero-bg-video" autoplay muted loop playsinline poster="assets/images/orange-park-office.png">
-      <source src="assets/videos/kidney-bg.mp4" type="video/mp4" />
-    </video>
-    <div class="hero-warm-overlay"></div>
-
-    <div class="container hero-inner">
-      <div class="hero-content">
-        <div class="warm-badge" data-i18n="hero_badge">
-          Accepting New Patients • Orange Park &amp; Northeast Florida
-        </div>
-        <h1 data-i18n="hero_title">Warm, Unhurried Kidney &amp; Blood Pressure Care.</h1>
-        <p class="hero-lead" data-i18n="hero_lead">
-          Led by <strong>Dr. Ahmad S. Barakzoy, M.D., FASN</strong>, Barakzoy Nephrology provides personalized, 
-          board-certified care for kidney health, high blood pressure, diabetic kidney disease, and dialysis support—with clear answers and time for every patient and family.
-        </p>
-
-        <div class="hero-actions">
-          <button class="btn btn-sage btn-lg" onclick="openBookingModal()" data-i18n="hero_cta_book">
-            Request an Appointment
-          </button>
-          <a href="tel:9045793578" class="btn btn-cream btn-lg" data-i18n="hero_cta_call">
-            Call (904) 579-3578
-          </a>
-        </div>
-
-        <!-- 3 Simple, Easy-to-Read Practice Highlights -->
-        <div class="hero-info-strip">
-          <div class="hero-info-item">
-            <span class="info-kicker" data-i18n="card_hours_title">Clinic Hours</span>
-            <p data-i18n="card_hours_body">Monday – Thursday: 8:00 AM – 5:00 PM<br />Friday – Sunday: Closed</p>
-          </div>
-          <div class="hero-info-item">
-            <span class="info-kicker" data-i18n="card_ins_title">Insurance Accepted</span>
-            <p data-i18n="card_ins_body">Medicare, Medicare Advantage, Medicaid, Florida Blue, Aetna, Cigna, UnitedHealthcare &amp; Tricare.</p>
-          </div>
-          <div class="hero-info-item">
-            <span class="info-kicker" data-i18n="card_loc_title">Easy Ground-Level Access</span>
-            <p data-i18n="card_loc_body">2035 Professional Center Dr., Suite A<br />Orange Park, FL 32073</p>
-          </div>
-        </div>
-      </div>
+  <!-- Language Active Notice (Shown for ES, FR, Persian) -->
+  <div class="lang-banner" id="langBanner" style="display:none;">
+    <div class="section-wrap lang-banner-inner">
+      <p id="langBannerText"></p>
+      <button class="lang-reset" onclick="changeSiteLanguage('en', document.querySelector('.lang-btn[data-lang=en]'))">English</button>
     </div>
-  </section>
+  </div>
 
-  <!-- 2. ABOUT DR. BARAKZOY -->
-  <section class="section section-cream" id="physician">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="eyebrow" data-i18n="sec_doc_eyebrow">Meet Your Physician</span>
-        <h2>Ahmad S. Barakzoy, M.D., FASN</h2>
-        <p data-i18n="sec_doc_sub">Double Board-Certified in Nephrology &amp; Internal Medicine • Over 20 Years of Experience</p>
+  <!-- =====================================================
+       FULL-SCREEN 2.5D INTERACTIVE HERO STAGE (100vh)
+       ===================================================== -->
+  <main>
+    <section class="hero-stage" id="hero" aria-roledescription="carousel" aria-label="Nephrology Specialties Showcase">
+
+      <!-- Layer 1: Morphing Warm Gradient Background + Ambient Glow (+ optional soft video texture on Slide 01) -->
+      <div class="layer-bg" aria-hidden="true">
+        <video class="hero-ambient-video" id="heroAmbientVideo" autoplay muted loop playsinline poster="assets/images/orange-park-office.png">
+          <source src="assets/videos/kidney-bg.mp4" type="video/mp4" />
+        </video>
+        <div class="bg-radial-base"></div>
+        <div class="bg-glow-orb bg-glow-primary"></div>
+        <div class="bg-glow-orb bg-glow-secondary"></div>
+        <div class="bg-grain"></div>
       </div>
 
-      <div class="physician-grid">
-        <div class="physician-photo-card">
-          <div class="portrait-wrap">
-            <img src="assets/images/dr-barakzoy.jpeg" alt="Dr. Ahmad S. Barakzoy, M.D., FASN" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="doctor-fallback" style="display:none;">
-              <div class="monogram">AB</div>
-              <span>Dr. Ahmad S. Barakzoy, M.D., FASN</span>
-            </div>
-          </div>
-          <div class="portrait-caption">
-            <span class="sage-pill">Double ABIM Board Certified</span>
-            <h3>Dr. Ahmad S. Barakzoy</h3>
-            <p class="role-sub">Nephrologist &amp; Hypertension Specialist</p>
-            <div class="soft-line"></div>
-            <p class="lang-line"><strong>Languages Spoken:</strong> English, Dari/Persian, Pashto, Urdu</p>
-          </div>
-        </div>
-
-        <div class="physician-bio-card">
-          <h3 data-i18n="bio_heading">Compassionate Care Tailored to You</h3>
-          <p data-i18n="bio_text">
-            Dr. Ahmad S. Barakzoy cares for adults and senior residents across Orange Park, Fleming Island, Green Cove Springs, 
-            and Jacksonville. He focuses on protecting remaining kidney function, gently controlling stubborn high blood pressure, 
-            managing diabetic kidney health, and coordinating closely with families, primary care doctors, and local dialysis centers.
-          </p>
-
-          <blockquote class="warm-quote">
-            “Patients and their families deserve unhurried time and plain, honest explanations of their lab results. Together, we create a practical care plan that fits comfortably into your daily life.”
-            <cite>— Dr. Ahmad S. Barakzoy, M.D., FASN</cite>
-          </blockquote>
-
-          <div class="credentials-two-col">
-            <div>
-              <h4>Training &amp; Board Certifications</h4>
-              <ul class="clean-bullets">
-                <li><strong>Board Certified:</strong> Nephrology &amp; Internal Medicine (ABIM)</li>
-                <li><strong>Fellow:</strong> American Society of Nephrology (FASN)</li>
-                <li><strong>Nephrology Fellowship:</strong> West Virginia University School of Medicine</li>
-                <li><strong>Residency &amp; M.D.:</strong> West Virginia University School of Medicine</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Hospital &amp; Dialysis Affiliations</h4>
-              <ul class="clean-bullets">
-                <li>HCA Florida Orange Park Hospital</li>
-                <li>Ascension St. Vincent's &amp; Baptist Medical Centers</li>
-                <li>Kindred Hospital North Florida</li>
-                <li>Fresenius Kidney Care &amp; DaVita Dialysis Centers</li>
-              </ul>
-            </div>
-          </div>
+      <!-- Layer 2: Oversized Display Keyword Behind Hero Subject -->
+      <div class="layer-word" aria-hidden="true">
+        <div class="word-parallax" id="wordParallax">
+          <div class="oversized-word" id="oversizedWord">PRESERVE</div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- 3. CARE & CONDITIONS TREATED (SIMPLE, CLEAR CARDS) -->
-  <section class="section section-sand" id="services">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="eyebrow" data-i18n="sec_srv_eyebrow">How We Help</span>
-        <h2 data-i18n="sec_srv_title">Kidney &amp; Blood Pressure Conditions We Treat</h2>
-        <p data-i18n="sec_srv_sub">Click any condition below to request an appointment or second opinion.</p>
-      </div>
+      <!-- Layer 3: Background Floating Elements (Smaller, Softer, Blurred) -->
+      <div class="layer-float-bg" id="floatBgLayer" aria-hidden="true"></div>
 
-      <div class="simple-conditions-grid">
-        <button class="warm-cond-card" onclick="openBookingModal('Chronic Kidney Disease (CKD)')">
-          <strong>Chronic Kidney Disease (Stages 1–5)</strong>
-          <span>Routine monitoring and gentle care to protect and preserve kidney function.</span>
-        </button>
-        <button class="warm-cond-card" onclick="openBookingModal('High Blood Pressure (Hypertension)')">
-          <strong>High Blood Pressure (Hypertension)</strong>
-          <span>Safe, personalized blood pressure control for resistant or complex hypertension.</span>
-        </button>
-        <button class="warm-cond-card" onclick="openBookingModal('Diabetic Kidney Care')">
-          <strong>Diabetic Kidney Disease</strong>
-          <span>Specialized kidney protection for patients living with Type 1 or Type 2 diabetes.</span>
-        </button>
-        <button class="warm-cond-card" onclick="openBookingModal('Lab Review: Protein or Blood in Urine')">
-          <strong>Proteinuria &amp; Hematuria</strong>
-          <span>Clear evaluation of protein or blood in the urine and abnormal creatinine/eGFR labs.</span>
-        </button>
-        <button class="warm-cond-card" onclick="openBookingModal('Fluid & Electrolyte Balance')">
-          <strong>Fluid Swelling &amp; Electrolyte Balance</strong>
-          <span>Careful management of leg/ankle swelling, sodium, potassium, and medication dosing.</span>
-        </button>
-        <button class="warm-cond-card" onclick="openBookingModal('Dialysis & Transplant Care')">
-          <strong>Dialysis &amp; Kidney Transplant Follow-Up</strong>
-          <span>Ongoing physician rounding at Fresenius and DaVita centers and post-transplant care.</span>
-        </button>
-      </div>
-
-      <div class="care-reassurance-bar">
-        <div>
-          <strong>Coordinated With Your Primary Care Doctor</strong>
-          <p>We send prompt visit summaries to your primary care physician and help review all medications to ensure they are safe for your kidneys.</p>
-        </div>
-        <button class="btn btn-sage" onclick="openBookingModal('New Patient Consultation')">Schedule a Consultation</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. NEW PATIENTS, INSURANCE & COMMON QUESTIONS -->
-  <section class="section section-cream" id="new-patients">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="eyebrow" data-i18n="sec_np_eyebrow">Patient &amp; Family Guide</span>
-        <h2 data-i18n="sec_np_title">Preparing for Your Visit &amp; Insurance</h2>
-        <p data-i18n="sec_np_sub">Simple, helpful details so your visit goes smoothly from start to finish.</p>
-      </div>
-
-      <div class="tab-controls">
-        <button class="tab-btn active" onclick="switchPatientTab('tab-visit', this)">What to Bring &amp; Office Policies</button>
-        <button class="tab-btn" onclick="switchPatientTab('tab-ins', this)">Accepted Insurance &amp; Billing</button>
-        <button class="tab-btn" onclick="switchPatientTab('tab-faq', this)">Common Questions (FAQ)</button>
-      </div>
-
-      <!-- TAB 1: FIRST VISIT -->
-      <div class="tab-panel active" id="tab-visit">
-        <div class="two-col-cards">
-          <div class="warm-card">
-            <h3>What to Bring to Your Appointment</h3>
-            <ul class="clean-bullets">
-              <li><strong>Photo ID &amp; Insurance Cards:</strong> Please bring your driver's license/ID and primary and secondary insurance cards.</li>
-              <li><strong>Medication Bottles or List:</strong> Bring all prescription bottles, over-the-counter medicines, and vitamins you take.</li>
-              <li><strong>Recent Lab Results:</strong> Recent blood work (creatinine/eGFR) or kidney ultrasound reports if done outside our office.</li>
-              <li><strong>Arrive 15 Minutes Early:</strong> Gives our friendly front desk time to complete your check-in comfortably.</li>
-            </ul>
-          </div>
-
-          <div class="warm-card">
-            <h3>Referrals &amp; 24-Hour Cancellation Policy</h3>
-            <ul class="clean-bullets">
-              <li><strong>Do You Need a Referral?</strong> Traditional Medicare and most PPO plans do not require a referral. HMO plans and Tricare Prime require a referral from your primary care doctor faxed to <strong>(904) 375-8568</strong>.</li>
-              <li><strong>Appointment Length:</strong> First consultations take 30–45 minutes so Dr. Barakzoy never has to rush; follow-ups take 15–20 minutes.</li>
-              <li><strong>24-Hour Cancellation Notice:</strong> Please call <strong>(904) 579-3578</strong> at least 24 hours ahead to reschedule. Missed visits without 24 hours notice carry a $25 fee (established patients) or $100 fee (new patients).</li>
-            </ul>
+      <!-- Layer 4: Dominant Center Hero Cutout Subject -->
+      <div class="layer-subject" id="subjectLayer">
+        <div class="subject-parallax" id="subjectParallax">
+          <div class="subject-bob">
+            <div class="subject-ground-glow" aria-hidden="true"></div>
+            <img
+              id="heroSubjectImg"
+              class="hero-subject-img"
+              src="assets/item-01-ckd-hero.png"
+              alt="Chronic Kidney Disease care sculptural illustration"
+              draggable="false"
+            />
+            <div class="hero-subject-fallback" id="heroSubjectFallback" aria-hidden="true"></div>
           </div>
         </div>
       </div>
 
-      <!-- TAB 2: INSURANCE -->
-      <div class="tab-panel" id="tab-ins">
-        <div class="two-col-cards">
-          <div class="warm-card">
-            <h3>Accepted Health Insurance Plans</h3>
-            <ul class="clean-bullets">
-              <li><strong>Medicare &amp; Medicare Advantage:</strong> Traditional Medicare Part B, Humana, UnitedHealthcare, Aetna, BlueCross BlueShield, WellCare &amp; Devoted Health.</li>
-              <li><strong>Medicaid Plans:</strong> Florida Medicaid and participating Medicaid Managed Care plans.</li>
-              <li><strong>Commercial &amp; Military Plans:</strong> Florida Blue (BCBS), Aetna, Cigna, UnitedHealthcare, UMR, Ambetter, AvMed &amp; Tricare.</li>
-            </ul>
-          </div>
+      <!-- Layer 5: Foreground Floating Elements (Sharper Outer Framing) -->
+      <div class="layer-float-fg" id="floatFgLayer" aria-hidden="true"></div>
 
-          <div class="warm-card">
-            <h3>Billing &amp; Good Faith Estimate</h3>
-            <ul class="clean-bullets">
-              <li><strong>Payment Options:</strong> Copayments and deductibles are due at check-in. We accept major credit/debit cards, HSA/FSA cards, checks, and cash.</li>
-              <li><strong>Self-Pay &amp; Good Faith Estimate:</strong> Uninsured or self-pay patients receive discounted time-of-service rates and a written Good Faith Estimate before care under the federal No Surprises Act.</li>
-              <li><strong>Billing Questions:</strong> Call <strong>(904) 579-3578</strong> (Monday – Thursday, 8:00 AM – 5:00 PM).</li>
-            </ul>
-          </div>
-        </div>
-      </div>
+      <!-- Layer 6: Foreground UI Overlay -->
+      <div class="layer-ui">
+        <div class="ui-grid">
 
-      <!-- TAB 3: COMMON QUESTIONS -->
-      <div class="tab-panel" id="tab-faq">
-        <div class="faq-simple-list">
-          <details class="warm-faq" open>
-            <summary>Is Dr. Barakzoy accepting new patients?</summary>
-            <p>Yes. We welcome new patients for kidney consultations, high blood pressure care, and second opinions at our Orange Park clinic.</p>
-          </details>
-          <details class="warm-faq">
-            <summary>What does a low eGFR or high creatinine mean?</summary>
-            <p>eGFR measures how well your kidneys filter waste from your blood. Dr. Barakzoy reviews your eGFR trend, urine protein, and blood pressure together to create a plan that protects your remaining kidney function.</p>
-          </details>
-          <details class="warm-faq">
-            <summary>How do I request prescription refills or medical records?</summary>
-            <p>For refills, ask your pharmacy to send an electronic request to our office or message us via the eCW Patient Portal. For medical records, complete our Records Release form below and fax it to <strong>(904) 375-8568</strong>.</p>
-          </details>
-          <details class="warm-faq">
-            <summary>Information for Referring Physicians &amp; Care Facilities</summary>
-            <p>Senior living communities and referring doctors may fax patient demographics, insurance, recent CMP/CBC/urinalysis labs, and referral notes to <strong>(904) 375-8568</strong> or call <strong>(904) 579-3578</strong> for urgent consultations.</p>
-          </details>
-        </div>
-      </div>
-    </div>
-  </section>
+          <!-- Left Info Panel -->
+          <div class="left-panel" id="leftPanel">
+            <div class="info-eyebrow stagger-el" id="slideEyebrow">01 · RENAL PRESERVATION</div>
+            <h1 class="info-headline stagger-el" id="slideHeadline">Protecting Every Stage Gently</h1>
+            <p class="info-subhead stagger-el" id="slideSubhead">Calm, proactive guidance for lasting kidney function</p>
+            <p class="info-desc stagger-el" id="slideDesc">Unhurried monitoring of eGFR, creatinine, and urine protein with a personalized care plan coordinated alongside your family and primary doctor.</p>
 
-  <!-- 5. PATIENT FORMS & ONLINE PORTAL -->
-  <section class="section section-sand" id="forms">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="eyebrow" data-i18n="sec_forms_eyebrow">Patient Paperwork &amp; Portal</span>
-        <h2 data-i18n="forms_title">Downloadable Patient Forms &amp; Portal</h2>
-        <p data-i18n="forms_sub">Download and fill out your forms at home, or log in to your online patient portal.</p>
-      </div>
-
-      <!-- Portal & Electronic Registration Banner -->
-      <div class="portal-warm-banner" id="portal">
-        <div>
-          <span class="gold-tag">Online Patient Access</span>
-          <h3>eCW Patient Portal &amp; Quick Pre-Registration</h3>
-          <p>View lab results, check upcoming appointments, or complete a quick online pre-registration summary before your visit.</p>
-        </div>
-        <div class="portal-btn-group">
-          <a href="https://mycw142.ecwcloud.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sage">Open eCW Patient Portal ↗</a>
-          <button class="btn btn-cream" onclick="openElectronicFormModal()">Online Pre-Registration</button>
-        </div>
-      </div>
-
-      <div class="forms-grid-3">
-        <a href="assets/forms/01_New_Patient_Registration_Form.docx" download class="doc-card">
-          <span class="doc-badge">Word (.DOCX)</span>
-          <h4>1. New Patient Registration Form</h4>
-          <p>Demographics, emergency contact, and insurance information.</p>
-          <span class="doc-link">Download Form ↓</span>
-        </a>
-        <a href="assets/forms/02_Patient_Medical_History_Form.docx" download class="doc-card">
-          <span class="doc-badge">Word (.DOCX)</span>
-          <h4>2. Medical History Form</h4>
-          <p>Past health conditions, surgeries, allergies, and family history.</p>
-          <span class="doc-link">Download Form ↓</span>
-        </a>
-        <a href="assets/forms/03_Medication_List_Form.docx" download class="doc-card">
-          <span class="doc-badge">Word (.DOCX)</span>
-          <h4>3. Medication List Form</h4>
-          <p>Current prescriptions, dosages, and over-the-counter supplements.</p>
-          <span class="doc-link">Download Form ↓</span>
-        </a>
-        <a href="assets/forms/04_HIPAA_Acknowledgment_and_PHI_Consent.docx" download class="doc-card">
-          <span class="doc-badge">Word (.DOCX)</span>
-          <h4>4. HIPAA Acknowledgment &amp; Consent</h4>
-          <p>Privacy acknowledgment and family communication authorization.</p>
-          <span class="doc-link">Download Form ↓</span>
-        </a>
-        <a href="assets/forms/05_Notice_of_Privacy_Practices.docx" download class="doc-card">
-          <span class="doc-badge">Word (.DOCX)</span>
-          <h4>5. Notice of Privacy Practices</h4>
-          <p>How your medical information is protected under HIPAA.</p>
-          <span class="doc-link">Download Form ↓</span>
-        </a>
-        <a href="assets/forms/06_Financial_Policy.docx" download class="doc-card">
-          <span class="doc-badge">Word (.DOCX)</span>
-          <h4>6. Financial Policy</h4>
-          <p>Insurance verification, copayments, and billing terms.</p>
-          <span class="doc-link">Download Form ↓</span>
-        </a>
-        <a href="assets/forms/07_Medical_Records_Release_Authorization.docx" download class="doc-card">
-          <span class="doc-badge">Word (.DOCX)</span>
-          <h4>7. Medical Records Release</h4>
-          <p>Authorize transfer of medical records to or from our office.</p>
-          <span class="doc-link">Download Form ↓</span>
-        </a>
-        <a href="assets/forms/08_Appointment_Cancellation_Policy.docx" download class="doc-card">
-          <span class="doc-badge">Word (.DOCX)</span>
-          <h4>8. Cancellation Policy</h4>
-          <p>24-hour advance notice policy for appointment changes.</p>
-          <span class="doc-link">Download Form ↓</span>
-        </a>
-        <a href="assets/forms/09_Good_Faith_Estimate_Notice.docx" download class="doc-card">
-          <span class="doc-badge">Word (.DOCX)</span>
-          <h4>9. Good Faith Estimate Notice</h4>
-          <p>Cost estimate rights for uninsured and self-pay patients.</p>
-          <span class="doc-link">Download Form ↓</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. CONTACT & LOCATION -->
-  <section class="section section-cream" id="contact">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="eyebrow" data-i18n="sec_contact_eyebrow">Visit or Call Us</span>
-        <h2 data-i18n="contact_title">Contact Barakzoy Nephrology</h2>
-        <p data-i18n="contact_sub">Ground-level wheelchair-accessible entrance with convenient parking right outside our door.</p>
-      </div>
-
-      <div class="contact-layout">
-        <div class="warm-card p-0 overflow-hidden">
-          <img src="assets/images/orange-park-office.png" alt="Barakzoy Nephrology Orange Park Clinic" class="office-banner-img" onerror="this.style.display='none';" />
-          <div class="p-28">
-            <span class="sage-pill">Orange Park Clinic</span>
-            <h3 style="margin-top:8px;">2035 Professional Center Drive, Suite A</h3>
-            <p class="city-line">Orange Park, FL 32073</p>
-
-            <div class="contact-details-list">
-              <div><strong>Telephone:</strong> <a href="tel:9045793578" class="phone-highlight">(904) 579-3578</a></div>
-              <div><strong>Fax:</strong> (904) 375-8568</div>
-              <div><strong>Email:</strong> <a href="mailto:BarakzoyNephrology@gmail.com">BarakzoyNephrology@gmail.com</a></div>
-              <div><strong>Office Phone Hours:</strong> Monday – Thursday, 8:00 AM – 5:00 PM</div>
-              <div><strong>Appointment Hours:</strong> Monday – Thursday, 9:00 AM – 5:00 PM (Fri–Sun Closed)</div>
-              <div><strong>Accessibility:</strong> Ground-level entry with dedicated surface parking directly in front of Suite A.</div>
+            <div class="info-pills stagger-el" id="slidePills">
+              <span>Stages 1–5 CKD</span>
+              <span>Lab Clarity</span>
+              <span>Medicare Accepted</span>
             </div>
 
-            <div class="emergency-note">
-              <strong>Medical Emergencies:</strong> For urgent symptoms, please call <strong>911</strong> or go to the nearest emergency room.
-            </div>
-          </div>
-
-          <iframe
-            title="Barakzoy Nephrology Google Map"
-            src="https://maps.google.com/maps?q=2035%20Professional%20Center%20Drive%20Suite%20A,%20Orange%20Park,%20FL%2032073&t=&z=15&ie=UTF8&iwloc=&output=embed"
-            width="100%"
-            height="240"
-            style="border:0; display:block;"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
-        </div>
-
-        <div class="warm-card">
-          <h3 data-i18n="inquiry_title">Send a Message to Our Office</h3>
-          <p class="body-p">Need help scheduling an appointment or checking insurance coverage? Send a note directly to our team.</p>
-
-          <form id="contactForm" onsubmit="handleContactSubmit(event)">
-            <div class="form-group">
-              <label for="cName">Full Name *</label>
-              <input type="text" id="cName" name="name" required placeholder="Your Full Name" />
-            </div>
-            <div class="form-row-2">
-              <div class="form-group">
-                <label for="cEmail">Email Address *</label>
-                <input type="email" id="cEmail" name="email" required placeholder="you@example.com" />
+            <div class="info-meta-row stagger-el">
+              <div class="info-metric">
+                <small data-i18n="lbl_key_metric">Care Highlight</small>
+                <strong id="slideMetric">Mon–Thu · 8 AM–5 PM</strong>
               </div>
-              <div class="form-group">
-                <label for="cPhone">Phone Number *</label>
-                <input type="tel" id="cPhone" name="phone" required placeholder="(904) 555-0199" />
+              <button class="btn-primary-stage" id="slideCtaBtn" onclick="openActiveSlideBooking()">
+                Book Kidney Visit
+              </button>
+            </div>
+          </div>
+
+          <!-- Center Open Stage Spacer (Exposes Hero Cutout & Keyword) -->
+          <div class="center-spacer" aria-hidden="true"></div>
+
+          <!-- Right Translucent Glassmorphism Quick-Preview Panel -->
+          <aside class="right-panel" aria-label="Quick Department Switcher">
+            <div class="panel-header">
+              <span data-i18n="quick_title">Departments</span>
+              <small>Orange Park, FL</small>
+            </div>
+            <ul class="quick-list" id="quickPreviewList"></ul>
+            <div class="panel-footer-actions">
+              <a href="tel:9045793578" class="btn-glass-phone">Call (904) 579-3578</a>
+              <a href="https://mycw142.ecwcloud.com/" target="_blank" rel="noopener noreferrer" class="btn-glass-link">eCW Patient Portal ↗</a>
+            </div>
+          </aside>
+
+        </div>
+
+        <!-- Bottom Navigation Bar -->
+        <div class="bottom-nav">
+          <div class="bottom-left">
+            <span class="slide-counter"><strong id="counterCurrent">01</strong> <span>/</span> <span id="counterTotal">05</span></span>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+
+          <div class="thumb-strip">
+            <button class="arrow-btn" id="prevBtn" aria-label="Previous specialty">‹</button>
+            <div class="thumb-avatars" id="thumbAvatars"></div>
+            <button class="arrow-btn" id="nextBtn" aria-label="Next specialty">›</button>
+          </div>
+
+          <div class="swipe-hint" data-i18n="swipe_hint">Drag · Swipe · ← →</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+         SECTION A: COLOR-BLOCKED SHOWCASE / CATALOG GRID
+         ===================================================== -->
+    <section class="section-catalog" id="catalog">
+      <div class="marquee-backdrop" aria-hidden="true">
+        <div class="marquee-track">
+          <span>BARAKZOY NEPHROLOGY &nbsp;·&nbsp; ORANGE PARK, FL &nbsp;·&nbsp; MON–THU 8 AM–5 PM &nbsp;·&nbsp; MEDICARE &amp; MEDICAID &nbsp;·&nbsp;</span>
+          <span>BARAKZOY NEPHROLOGY &nbsp;·&nbsp; ORANGE PARK, FL &nbsp;·&nbsp; MON–THU 8 AM–5 PM &nbsp;·&nbsp; MEDICARE &amp; MEDICAID &nbsp;·&nbsp;</span>
+        </div>
+      </div>
+
+      <div class="section-wrap">
+        <div class="section-head text-center">
+          <span class="eyebrow-warm" data-i18n="cat_eyebrow">Our Specialties</span>
+          <h2 data-i18n="cat_title">Dedicated Kidney &amp; Blood Pressure Care</h2>
+          <p data-i18n="cat_sub">Select any area of care below to explore it on the interactive showcase stage above.</p>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION B: EDITORIAL STATEMENT, PHYSICIAN & CREDIBILITY
+         ===================================================== -->
+    <section class="section-editorial" id="physician">
+      <div class="section-wrap">
+        <div class="cred-strip">
+          <div class="cred-item">
+            <strong>20+</strong>
+            <span data-i18n="stat_years">Years of Clinical Experience</span>
+          </div>
+          <div class="cred-item">
+            <strong>2×</strong>
+            <span data-i18n="stat_board">ABIM Board Certified</span>
+          </div>
+          <div class="cred-item">
+            <strong>4</strong>
+            <span data-i18n="stat_langs">Languages Spoken</span>
+          </div>
+          <div class="cred-item">
+            <strong>Mon–Thu</strong>
+            <span data-i18n="stat_hours">8:00 AM – 5:00 PM</span>
+          </div>
+        </div>
+
+        <div class="editorial-layout">
+          <div class="editorial-portrait">
+            <div class="portrait-frame">
+              <img
+                src="assets/images/dr-barakzoy.jpeg"
+                alt="Dr. Ahmad S. Barakzoy, M.D., FASN"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="portrait-fallback" style="display:none;">
+                <span class="pf-mono">AB</span>
+                <span>Dr. Ahmad S. Barakzoy, M.D., FASN</span>
               </div>
             </div>
-            <div class="form-group">
-              <label for="cSubject">How Can We Help? *</label>
-              <select id="cSubject" name="subject">
-                <option value="Appointment Request">Request an Appointment</option>
-                <option value="Insurance / Billing Question">Insurance or Billing Question</option>
-                <option value="Referring Provider / Facility">Referring Doctor or Senior Residence</option>
-                <option value="General Question">General Office Question</option>
-              </select>
+            <div class="portrait-meta">
+              <span class="pill-sage-dark">Fellow, American Society of Nephrology</span>
+              <h3>Dr. Ahmad S. Barakzoy</h3>
+              <p class="portrait-role">Nephrology &amp; Internal Medicine · Active FL License</p>
+              <p class="portrait-langs"><strong>Languages:</strong> English, Dari/Persian, Pashto, Urdu</p>
             </div>
-            <div class="form-group">
-              <label for="cMessage">Message *</label>
-              <textarea id="cMessage" name="message" rows="4" required placeholder="Write your message here..."></textarea>
-            </div>
+          </div>
 
-            <div class="hipaa-warm-box">
-              Please do not include sensitive medical numbers (such as SSN) in this general form. For medical records or urgent questions, call <strong>(904) 579-3578</strong>.
-            </div>
+          <div class="editorial-content">
+            <span class="eyebrow-gold" data-i18n="doc_eyebrow">Physician Philosophy</span>
+            <blockquote class="editorial-quote">
+              “Patients and senior residents deserve unhurried time, warm respect, and plain explanations of their labs. Together with your family and primary care doctor, we build a calm, practical plan that fits daily life.”
+            </blockquote>
+            <p class="editorial-cite">— Ahmad S. Barakzoy, M.D., FASN · West Virginia University School of Medicine</p>
 
-            <button type="submit" class="btn btn-sage btn-block" id="contactSubmitBtn">Send Message</button>
-            <div class="feedback-box" id="contactFeedback" style="display:none;"></div>
-          </form>
+            <div class="editorial-pillars">
+              <div class="pillar">
+                <h4>Training &amp; Board Certifications</h4>
+                <ul>
+                  <li>Double Board Certified — ABIM Nephrology &amp; Internal Medicine</li>
+                  <li>Nephrology Fellowship — WVU School of Medicine, Morgantown</li>
+                  <li>Internal Medicine Residency &amp; M.D. — WVU School of Medicine</li>
+                </ul>
+              </div>
+              <div class="pillar">
+                <h4>Hospital &amp; Dialysis Affiliations</h4>
+                <ul>
+                  <li>HCA Florida Orange Park Hospital</li>
+                  <li>Ascension St. Vincent's &amp; Baptist Medical Centers</li>
+                  <li>Kindred Hospital North Florida</li>
+                  <li>Fresenius Kidney Care &amp; DaVita Dialysis Centers</li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- WARM FOOTER -->
+    <!-- =====================================================
+         SECTION C: PATIENT ESSENTIALS, 9 FORMS & CLOSING CTA
+         ===================================================== -->
+    <section class="section-essentials" id="forms">
+      <div class="section-wrap">
+        <div class="section-head text-center">
+          <span class="eyebrow-warm" data-i18n="forms_eyebrow">Simple Visit Prep</span>
+          <h2 data-i18n="forms_title">Patient Guide, Insurance &amp; Forms</h2>
+          <p data-i18n="forms_sub">Clear visit details and all nine downloadable Microsoft Word forms ready before you arrive.</p>
+        </div>
+
+        <!-- Clean 3-Tab Guide -->
+        <div class="tabs-bar" role="tablist">
+          <button class="tab-pill active" role="tab" aria-selected="true" onclick="switchTab('tab-visit', this)">First Visit &amp; Policies</button>
+          <button class="tab-pill" role="tab" aria-selected="false" onclick="switchTab('tab-insurance', this)">Insurance &amp; Billing</button>
+          <button class="tab-pill" role="tab" aria-selected="false" onclick="switchTab('tab-faq', this)">Common Questions</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-visit">
+          <div class="warm-two-col">
+            <div class="linen-card">
+              <h3>What to Bring to Your Visit</h3>
+              <ul class="linen-list">
+                <li><strong>Photo ID &amp; Insurance Cards:</strong> Current driver's license or passport plus primary and secondary insurance cards.</li>
+                <li><strong>Medication Bottles or List:</strong> All prescriptions, over-the-counter medicines, and daily vitamins.</li>
+                <li><strong>Recent Labs &amp; Imaging:</strong> Blood work (creatinine/eGFR), urinalysis, or kidney ultrasound results if done elsewhere.</li>
+                <li><strong>Arrive 15 Minutes Early:</strong> Plenty of calm time for check-in at our ground-level Orange Park suite.</li>
+              </ul>
+            </div>
+            <div class="linen-card">
+              <h3>Referrals &amp; 24-Hour Policy</h3>
+              <ul class="linen-list">
+                <li><strong>Specialist Referrals:</strong> Traditional Medicare and most PPO plans need no referral. HMO &amp; Tricare Prime referrals should be faxed to <strong>(904) 375-8568</strong>.</li>
+                <li><strong>Visit Lengths:</strong> New patient consultations last 30–45 minutes; follow-ups take 15–20 minutes.</li>
+                <li><strong>24-Hour Cancellation Notice:</strong> Call <strong>(904) 579-3578</strong> at least 24 hours ahead. Missed visits incur a $25 fee (established) or $100 fee (new patients).</li>
+                <li><strong>Clinic Hours:</strong> Monday – Thursday, 8:00 AM – 5:00 PM (Phone) / 9:00 AM – 5:00 PM (Visits). Friday – Sunday: Closed.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-insurance">
+          <div class="warm-two-col">
+            <div class="linen-card">
+              <h3>Accepted Insurance Plans</h3>
+              <ul class="linen-list">
+                <li><strong>Medicare &amp; Advantage:</strong> Traditional Medicare Part B, Humana, UnitedHealthcare, Aetna, BlueCross BlueShield, WellCare &amp; Devoted Health.</li>
+                <li><strong>Medicaid Plans:</strong> Florida Medicaid and participating Medicaid Managed Care plans.</li>
+                <li><strong>Commercial &amp; Military:</strong> Florida Blue (BCBS), Aetna, Cigna, UnitedHealthcare, UMR, Ambetter, AvMed &amp; Tricare.</li>
+              </ul>
+            </div>
+            <div class="linen-card">
+              <h3>Billing &amp; Good Faith Estimate</h3>
+              <ul class="linen-list">
+                <li><strong>Payments:</strong> Copays and deductibles are due at check-in. We accept cards, HSA/FSA, personal checks, and cash.</li>
+                <li><strong>Self-Pay &amp; No Surprises Act:</strong> Discounted self-pay rates and written Good Faith Estimates are available prior to scheduled care.</li>
+                <li><strong>Billing Desk:</strong> Call <strong>(904) 579-3578</strong> (Mon–Thu, 8 AM – 5 PM) or email <strong>BarakzoyNephrology@gmail.com</strong>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-faq">
+          <div class="faq-stack">
+            <details class="warm-details" open>
+              <summary>Are you accepting new patients and senior residence referrals?</summary>
+              <p>Yes. Dr. Barakzoy welcomes new adult patients, families, and referrals from primary care doctors and senior living communities. Facilities may fax demographics, insurance, and recent CMP/CBC/urinalysis labs to <strong>(904) 375-8568</strong>.</p>
+            </details>
+            <details class="warm-details">
+              <summary>What does a low eGFR or protein in urine mean?</summary>
+              <p>eGFR estimates kidney filtering capacity. Dr. Barakzoy evaluates your eGFR trend alongside urine protein and blood pressure so you leave with clear, calm answers and a protective plan.</p>
+            </details>
+            <details class="warm-details">
+              <summary>How do I request refills or medical records?</summary>
+              <p>Ask your pharmacy to send an electronic refill request or message us via the eCW Patient Portal. For records, download Form #7 below and fax it to <strong>(904) 375-8568</strong>.</p>
+            </details>
+          </div>
+        </div>
+
+        <!-- 9 Editable Word Forms -->
+        <div class="forms-subhead">
+          <h3>Downloadable Patient Forms (Editable Word .DOCX)</h3>
+          <a href="https://mycw142.ecwcloud.com/" target="_blank" rel="noopener noreferrer" class="link-portal-inline">Already established? Open eCW Patient Portal ↗</a>
+        </div>
+
+        <div class="forms-grid">
+          <a href="assets/forms/01_New_Patient_Registration_Form.docx" download class="form-tile"><span class="ft-code">BN-01</span><h4>New Patient Registration</h4><p>Demographics, emergency contact &amp; insurance.</p><span class="ft-dl">Download .DOCX ↓</span></a>
+          <a href="assets/forms/02_Patient_Medical_History_Form.docx" download class="form-tile"><span class="ft-code">BN-02</span><h4>Medical History Form</h4><p>Conditions, surgeries, allergies &amp; family history.</p><span class="ft-dl">Download .DOCX ↓</span></a>
+          <a href="assets/forms/03_Medication_List_Form.docx" download class="form-tile"><span class="ft-code">BN-03</span><h4>Medication List Form</h4><p>Prescriptions, doses &amp; daily supplements.</p><span class="ft-dl">Download .DOCX ↓</span></a>
+          <a href="assets/forms/04_HIPAA_Acknowledgment_and_PHI_Consent.docx" download class="form-tile"><span class="ft-code">BN-04</span><h4>HIPAA &amp; PHI Consent</h4><p>Privacy receipt &amp; family contact consent.</p><span class="ft-dl">Download .DOCX ↓</span></a>
+          <a href="assets/forms/05_Notice_of_Privacy_Practices.docx" download class="form-tile"><span class="ft-code">BN-05</span><h4>Notice of Privacy Practices</h4><p>How we safeguard your health records.</p><span class="ft-dl">Download .DOCX ↓</span></a>
+          <a href="assets/forms/06_Financial_Policy.docx" download class="form-tile"><span class="ft-code">BN-06</span><h4>Financial Policy</h4><p>Insurance billing, copays &amp; payment terms.</p><span class="ft-dl">Download .DOCX ↓</span></a>
+          <a href="assets/forms/07_Medical_Records_Release_Authorization.docx" download class="form-tile"><span class="ft-code">BN-07</span><h4>Records Release Auth.</h4><p>Transfer records to or from our clinic.</p><span class="ft-dl">Download .DOCX ↓</span></a>
+          <a href="assets/forms/08_Appointment_Cancellation_Policy.docx" download class="form-tile"><span class="ft-code">BN-08</span><h4>Cancellation Policy</h4><p>24-hour advance notice agreement.</p><span class="ft-dl">Download .DOCX ↓</span></a>
+          <a href="assets/forms/09_Good_Faith_Estimate_Notice.docx" download class="form-tile"><span class="ft-code">BN-09</span><h4>Good Faith Estimate</h4><p>No Surprises Act rights for self-pay care.</p><span class="ft-dl">Download .DOCX ↓</span></a>
+        </div>
+
+        <!-- Closing Conversion CTA Banner -->
+        <div class="closing-cta">
+          <div>
+            <span class="eyebrow-gold">Orange Park Primary Clinic</span>
+            <h3 data-i18n="cta_headline">Ready for Calm, Unhurried Kidney Care?</h3>
+            <p>Speak with our scheduling desk Monday–Thursday (8 AM–5 PM) or send an appointment request straight to our office.</p>
+          </div>
+          <div class="closing-cta-actions">
+            <button class="btn-primary-stage" onclick="openBookingModal('New Patient Consultation')">Request Appointment</button>
+            <a href="tel:9045793578" class="btn-outline-cream">Call (904) 579-3578</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Split -->
+    <section class="section-contact" id="contact">
+      <div class="section-wrap">
+        <div class="contact-grid">
+          <div class="clinic-card">
+            <img
+              src="assets/images/orange-park-office.png"
+              alt="Barakzoy Nephrology Orange Park Clinic Exterior"
+              class="clinic-photo"
+              onerror="this.style.display='none';"
+            />
+            <div class="clinic-body">
+              <span class="pill-sage-light">Orange Park, Florida</span>
+              <h3>2035 Professional Center Drive, Suite A</h3>
+              <p class="clinic-city">Orange Park, FL 32073 · Ground-Level Wheelchair Access</p>
+              <ul class="clinic-meta">
+                <li><strong>Phone:</strong> <a href="tel:9045793578">(904) 579-3578</a></li>
+                <li><strong>Fax:</strong> (904) 375-8568</li>
+                <li><strong>Email:</strong> <a href="mailto:BarakzoyNephrology@gmail.com">BarakzoyNephrology@gmail.com</a></li>
+                <li><strong>Phone Hours:</strong> Mon–Thu, 8:00 AM – 5:00 PM</li>
+                <li><strong>Appointments:</strong> Mon–Thu, 9:00 AM – 5:00 PM (Fri–Sun Closed)</li>
+              </ul>
+              <div class="clinic-alert">
+                <strong>Emergencies:</strong> Do not use web forms for urgent symptoms. Dial <strong>911</strong> or go to the nearest ER.
+              </div>
+            </div>
+            <iframe
+              title="Barakzoy Nephrology Location Map"
+              src="https://maps.google.com/maps?q=2035%20Professional%20Center%20Drive%20Suite%20A,%20Orange%20Park,%20FL%2032073&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="210"
+              style="border:0; display:block;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <div class="contact-form-card">
+            <span class="eyebrow-warm">Direct Message</span>
+            <h3 data-i18n="form_heading">Send Our Office a Note</h3>
+            <p class="form-sub">Questions about insurance, directions, or senior residence referrals? Our front desk receives messages directly via email.</p>
+
+            <form id="contactForm" onsubmit="handleContactSubmit(event)">
+              <div class="f-group">
+                <label for="cName">Full Name *</label>
+                <input type="text" id="cName" name="name" required placeholder="Your full name" />
+              </div>
+              <div class="f-row">
+                <div class="f-group">
+                  <label for="cEmail">Email Address *</label>
+                  <input type="email" id="cEmail" name="email" required placeholder="you@example.com" />
+                </div>
+                <div class="f-group">
+                  <label for="cPhone">Phone Number *</label>
+                  <input type="tel" id="cPhone" name="phone" required placeholder="(904) 555-0199" />
+                </div>
+              </div>
+              <div class="f-group">
+                <label for="cSubject">Topic *</label>
+                <select id="cSubject" name="subject">
+                  <option value="Appointment Request">Request an Appointment</option>
+                  <option value="Insurance or Billing">Insurance or Billing Question</option>
+                  <option value="Senior Residence / Referral">Referring Doctor or Senior Residence</option>
+                  <option value="General Office Question">General Office Question</option>
+                </select>
+              </div>
+              <div class="f-group">
+                <label for="cMessage">Message *</label>
+                <textarea id="cMessage" name="message" rows="4" required placeholder="How may we help you?"></textarea>
+              </div>
+              <p class="hipaa-hint">Please do not send SSNs or sensitive medical records here. Use the secure eCW Patient Portal or call (904) 579-3578.</p>
+              <button type="submit" class="btn-form-submit" id="contactSubmitBtn">Send Message to Office</button>
+              <div class="form-feedback" id="contactFeedback" style="display:none;"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section D: Minimal Footer -->
   <footer class="footer">
-    <div class="container footer-top">
+    <div class="section-wrap footer-grid">
       <div>
-        <h4>Barakzoy Nephrology</h4>
-        <p class="footer-gold">Dr. Ahmad S. Barakzoy, M.D., FASN • Nephrology &amp; Hypertension</p>
-        <p class="footer-desc">
-          2035 Professional Center Drive, Suite A, Orange Park, FL 32073<br />
-          Phone: <a href="tel:9045793578">(904) 579-3578</a> • Fax: (904) 375-8568<br />
-          Hours: Monday – Thursday, 8:00 AM – 5:00 PM (Fri–Sun Closed)
-        </p>
+        <div class="footer-brand">
+          <span class="brand-emblem small">BN</span>
+          <strong>Barakzoy Nephrology</strong>
+        </div>
+        <p class="footer-tag">Dr. Ahmad S. Barakzoy, M.D., FASN · Nephrology &amp; Hypertension</p>
+        <p class="footer-addr">2035 Professional Center Dr., Suite A, Orange Park, FL 32073<br />Mon–Thu 8:00 AM – 5:00 PM · Fri–Sun Closed</p>
       </div>
-
       <div>
-        <h5>Quick Navigation</h5>
-        <ul class="footer-links">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="#hero">Showcase Stage</a></li>
+          <li><a href="#catalog">Specialties</a></li>
           <li><a href="#physician">About Dr. Barakzoy</a></li>
-          <li><a href="#services">Care &amp; Conditions</a></li>
-          <li><a href="#new-patients">New Patients &amp; Insurance</a></li>
-          <li><a href="#forms">Downloadable Forms</a></li>
-          <li><a href="#portal">eCW Patient Portal</a></li>
+          <li><a href="#forms">Patient Forms</a></li>
+          <li><a href="https://mycw142.ecwcloud.com/" target="_blank" rel="noopener noreferrer">eCW Patient Portal ↗</a></li>
         </ul>
       </div>
-
       <div>
-        <h5>Privacy &amp; Compliance</h5>
-        <ul class="footer-links">
-          <li><button class="link-btn" onclick="openLegalModal('privacy')">Website Privacy Policy</button></li>
-          <li><button class="link-btn" onclick="openLegalModal('hipaa')">HIPAA Notice of Privacy Practices</button></li>
-          <li><button class="link-btn" onclick="openLegalModal('terms')">Website Terms of Use</button></li>
-          <li><button class="link-btn" onclick="openLegalModal('disclaimer')">Medical Disclaimer</button></li>
-          <li><button class="link-btn" onclick="openLegalModal('gfe')">Good Faith Estimate Notice</button></li>
+        <h5>Contact &amp; Privacy</h5>
+        <ul>
+          <li><a href="tel:9045793578">(904) 579-3578</a> · Fax (904) 375-8568</li>
+          <li><a href="mailto:BarakzoyNephrology@gmail.com">BarakzoyNephrology@gmail.com</a></li>
+          <li><button class="footer-link-btn" onclick="openLegalModal('privacy')">Privacy Policy &amp; HIPAA</button></li>
+          <li><button class="footer-link-btn" onclick="openLegalModal('terms')">Terms &amp; Medical Disclaimer</button></li>
+          <li><button class="footer-link-btn" onclick="openLegalModal('gfe')">Good Faith Estimate Notice</button></li>
         </ul>
       </div>
     </div>
-
     <div class="footer-bottom">
-      <div class="container footer-bottom-flex">
-        <span>© <span id="yearSpan">2026</span> Ahmad S. Barakzoy, M.D., LLC (Barakzoy Nephrology). All Rights Reserved.</span>
-        <span>BarakzoyNephrology@gmail.com</span>
+      <div class="section-wrap footer-bottom-inner">
+        <span>© <span id="yearSpan">2026</span> Ahmad S. Barakzoy, M.D., LLC. All Rights Reserved.</span>
+        <span>Orange Park &amp; Northeast Florida</span>
       </div>
     </div>
   </footer>
 
-  <!-- MODAL 1: APPOINTMENT REQUEST -->
+  <!-- Booking Modal -->
   <div class="modal-backdrop" id="bookingModal" onclick="closeModal('bookingModal', event)">
-    <div class="modal-card">
-      <button class="modal-close" onclick="closeModal('bookingModal', event, true)">×</button>
-      <span class="eyebrow">Schedule a Visit</span>
-      <h3>Request an Appointment</h3>
-      <p class="modal-desc">Call <a href="tel:9045793578"><strong>(904) 579-3578</strong></a> (Mon–Thu, 8 AM – 5 PM) or send your request below.</p>
-      <form onsubmit="handleBookingSubmit(event)">
-        <div class="form-row-2">
-          <div class="form-group"><label>Patient Full Name *</label><input type="text" id="bName" required /></div>
-          <div class="form-group"><label>Callback Phone *</label><input type="tel" id="bPhone" required /></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+      <button class="modal-close" onclick="closeModal('bookingModal', event, true)" aria-label="Close modal">×</button>
+      <span class="eyebrow-warm">Schedule a Consultation</span>
+      <h3 id="bookingModalTitle">Request an Appointment</h3>
+      <p class="modal-sub">Call <a href="tel:9045793578"><strong>(904) 579-3578</strong></a> (Mon–Thu, 8 AM–5 PM) or send your request straight to our scheduling desk.</p>
+      <form id="bookingForm" onsubmit="handleBookingSubmit(event)">
+        <div class="f-row">
+          <div class="f-group"><label for="bName">Patient Full Name *</label><input type="text" id="bName" required /></div>
+          <div class="f-group"><label for="bPhone">Callback Phone *</label><input type="tel" id="bPhone" required /></div>
         </div>
-        <div class="form-row-2">
-          <div class="form-group">
-            <label>Visit Type *</label>
+        <div class="f-row">
+          <div class="f-group">
+            <label for="bType">Visit Type</label>
             <select id="bType">
               <option>New Patient Consultation</option>
               <option>Established Patient Follow-Up</option>
               <option>Second Opinion</option>
             </select>
           </div>
-          <div class="form-group"><label>Reason for Visit</label><input type="text" id="bReason" placeholder="e.g., Kidney Checkup, Blood Pressure" /></div>
+          <div class="f-group"><label for="bReason">Specialty / Reason</label><input type="text" id="bReason" placeholder="e.g., CKD, Blood Pressure" /></div>
         </div>
-        <div class="form-group"><label>Insurance Plan &amp; Preferred Day (Mon–Thu)</label><input type="text" id="bNotes" placeholder="e.g., Medicare, Tuesday Morning" /></div>
-        <button type="submit" class="btn btn-sage btn-block">Submit Appointment Request</button>
-        <div class="feedback-box" id="bookingFeedback" style="display:none;"></div>
+        <div class="f-group"><label for="bNotes">Insurance Plan &amp; Preferred Day (Mon–Thu)</label><input type="text" id="bNotes" placeholder="e.g., Medicare, Tuesday Morning" /></div>
+        <button type="submit" class="btn-form-submit" id="bookingSubmitBtn">Submit Appointment Request</button>
+        <div class="form-feedback" id="bookingFeedback" style="display:none;"></div>
       </form>
     </div>
   </div>
 
-  <!-- MODAL 2: ELECTRONIC PRE-REGISTRATION -->
-  <div class="modal-backdrop" id="electronicFormModal" onclick="closeModal('electronicFormModal', event)">
-    <div class="modal-card modal-lg">
-      <button class="modal-close" onclick="closeModal('electronicFormModal', event, true)">×</button>
-      <span class="eyebrow">Digital Check-In</span>
-      <h3>Online New Patient Pre-Registration</h3>
-      <p class="modal-desc">Complete your summary below and click <strong>Print Summary</strong> to bring to your appointment.</p>
-      <form id="eIntakeForm" onsubmit="generateIntakeSummary(event)">
-        <div class="form-row-2">
-          <div class="form-group"><label>Patient Full Name *</label><input type="text" id="efName" required /></div>
-          <div class="form-group"><label>Date of Birth *</label><input type="date" id="efDob" required /></div>
-        </div>
-        <div class="form-row-2">
-          <div class="form-group"><label>Phone Number *</label><input type="tel" id="efPhone" required /></div>
-          <div class="form-group"><label>Email Address</label><input type="email" id="efEmail" /></div>
-        </div>
-        <div class="form-row-2">
-          <div class="form-group"><label>Primary Insurance *</label><input type="text" id="efIns" required placeholder="e.g., Medicare, Florida Blue" /></div>
-          <div class="form-group"><label>Primary Care Doctor</label><input type="text" id="efRef" /></div>
-        </div>
-        <div class="form-group"><label>Reason for Visit *</label><textarea id="efReason" rows="2" required></textarea></div>
-        <button type="submit" class="btn btn-sage">Create Printable Summary</button>
-      </form>
-      <div id="intakeSummaryOutput" class="intake-output" style="display:none;"></div>
-    </div>
-  </div>
-
-  <!-- MODAL 3: LEGAL & PRIVACY -->
+  <!-- Legal Modal -->
   <div class="modal-backdrop" id="legalModal" onclick="closeModal('legalModal', event)">
-    <div class="modal-card modal-lg">
-      <button class="modal-close" onclick="closeModal('legalModal', event, true)">×</button>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" onclick="closeModal('legalModal', event, true)" aria-label="Close modal">×</button>
       <div id="legalModalBody"></div>
     </div>
   </div>
