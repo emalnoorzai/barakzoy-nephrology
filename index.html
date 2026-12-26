@@ -57,7 +57,7 @@
     </div>
   </div>
 
-  <!-- Minimal Fixed Top Navbar (2-Row Zero-Overflow Layout on Mobile) -->
+  <!-- Minimal Single-Row Top Navbar (English Only) -->
   <header class="navbar" id="navbar">
     <div class="nav-inner">
       <a href="#hero" class="brand" aria-label="Barakzoy Nephrology Home">
@@ -69,36 +69,20 @@
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
-        <a href="#hero" class="nav-link active" data-i18n="nav_showcase">Showcase</a>
-        <a href="#catalog" class="nav-link" data-i18n="nav_catalog">Specialties</a>
-        <a href="#physician" class="nav-link" data-i18n="nav_physician">Dr. Barakzoy</a>
-        <a href="#forms" class="nav-link" data-i18n="nav_forms">Forms &amp; Guide</a>
-        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+        <a href="#hero" class="nav-link active">Showcase</a>
+        <a href="#catalog" class="nav-link">Specialties</a>
+        <a href="#physician" class="nav-link">Dr. Barakzoy</a>
+        <a href="#forms" class="nav-link">Forms &amp; Guide</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="mobile-a11y-btn" id="mobileFontBtn" onclick="toggleFontSize()">A+ Larger Text</button>
       </nav>
 
-      <div class="nav-utility-group">
-        <div class="lang-switcher" role="group" aria-label="Select Language">
-          <button class="lang-btn active" data-lang="en" onclick="changeSiteLanguage('en', this)">EN</button>
-          <button class="lang-btn" data-lang="es" onclick="changeSiteLanguage('es', this)">ES</button>
-          <button class="lang-btn" data-lang="fr" onclick="changeSiteLanguage('fr', this)">FR</button>
-          <button class="lang-btn" data-lang="fa" onclick="changeSiteLanguage('fa', this)">فارسی</button>
-        </div>
-        <button class="a11y-btn" id="fontToggleBtn" onclick="toggleFontSize()" title="Increase Text Size">A+</button>
-      </div>
-
       <div class="nav-cta-group">
-        <button class="btn-nav-cta" onclick="openBookingModal()" data-i18n="nav_cta">Book Visit</button>
+        <button class="a11y-btn" id="fontToggleBtn" onclick="toggleFontSize()" title="Increase Text Size">A+</button>
+        <button class="btn-nav-cta" onclick="openBookingModal()">Book Visit</button>
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
-      </div>
-    </div>
-
-    <!-- Language Active Notice (Sits neatly directly below navbar) -->
-    <div class="lang-banner" id="langBanner" style="display:none;">
-      <div class="section-wrap lang-banner-inner">
-        <p id="langBannerText"></p>
-        <button class="lang-reset" onclick="changeSiteLanguage('en', document.querySelector('.lang-btn[data-lang=en]'))">English</button>
       </div>
     </div>
   </header>
@@ -127,7 +111,7 @@
         </div>
       </div>
 
-      <!-- Layer 3: Background Floating Elements (Smaller, Softer, Blurred) -->
+      <!-- Layer 3: Subtle Outer Background Accents (Desktop Only) -->
       <div class="layer-float-bg" id="floatBgLayer" aria-hidden="true"></div>
 
       <!-- Layer 4: Dominant Center Hero Cutout Subject -->
@@ -149,7 +133,7 @@
         </div>
       </div>
 
-      <!-- Layer 5: Foreground Floating Elements (Sharper Outer Framing) -->
+      <!-- Layer 5: Subtle Outer Foreground Accents (Desktop Only, Never Overlaps Center) -->
       <div class="layer-float-fg" id="floatFgLayer" aria-hidden="true"></div>
 
       <!-- Layer 6: Foreground UI Overlay -->
@@ -171,7 +155,7 @@
 
             <div class="info-meta-row stagger-el">
               <div class="info-metric">
-                <small data-i18n="lbl_key_metric">Care Highlight</small>
+                <small>Care Highlight</small>
                 <strong id="slideMetric">Mon–Thu · 8 AM–5 PM</strong>
               </div>
               <button class="btn-primary-stage" id="slideCtaBtn" onclick="openActiveSlideBooking()">
@@ -186,7 +170,7 @@
           <!-- Right Translucent Glassmorphism Quick-Preview Panel -->
           <aside class="right-panel" aria-label="Quick Department Switcher">
             <div class="panel-header">
-              <span data-i18n="quick_title">Departments</span>
+              <span>Departments</span>
               <small>Orange Park, FL</small>
             </div>
             <ul class="quick-list" id="quickPreviewList"></ul>
@@ -213,7 +197,7 @@
             <button class="arrow-btn" id="nextBtn" aria-label="Next specialty">›</button>
           </div>
 
-          <div class="swipe-hint" data-i18n="swipe_hint">Drag · Swipe · ← →</div>
+          <div class="swipe-hint">Drag · Swipe · ← →</div>
         </div>
       </div>
 
@@ -232,9 +216,9 @@
 
       <div class="section-wrap">
         <div class="section-head text-center">
-          <span class="eyebrow-gold" data-i18n="cat_eyebrow">Our Specialties</span>
-          <h2 data-i18n="cat_title">Dedicated Kidney &amp; Blood Pressure Care</h2>
-          <p data-i18n="cat_sub">Select any area of care below to explore it on the interactive showcase stage above.</p>
+          <span class="eyebrow-gold">Our Specialties</span>
+          <h2>Dedicated Kidney &amp; Blood Pressure Care</h2>
+          <p>Select any area of care below to explore it on the interactive showcase stage above.</p>
         </div>
 
         <div class="catalog-grid" id="catalogGrid"></div>
@@ -249,19 +233,19 @@
         <div class="cred-strip">
           <div class="cred-item">
             <strong>20+</strong>
-            <span data-i18n="stat_years">Years of Clinical Experience</span>
+            <span>Years of Clinical Experience</span>
           </div>
           <div class="cred-item">
             <strong>2×</strong>
-            <span data-i18n="stat_board">ABIM Board Certified</span>
+            <span>ABIM Board Certified</span>
           </div>
           <div class="cred-item">
             <strong>4</strong>
-            <span data-i18n="stat_langs">Languages Spoken</span>
+            <span>Languages Spoken in Clinic</span>
           </div>
           <div class="cred-item">
             <strong>Mon–Thu</strong>
-            <span data-i18n="stat_hours">8:00 AM – 5:00 PM</span>
+            <span>8:00 AM – 5:00 PM</span>
           </div>
         </div>
 
@@ -289,7 +273,7 @@
           </div>
 
           <div class="editorial-content">
-            <span class="eyebrow-gold" data-i18n="doc_eyebrow">Physician Philosophy</span>
+            <span class="eyebrow-gold">Physician Philosophy</span>
             <blockquote class="editorial-quote">
               “Patients and senior residents deserve unhurried time, warm respect, and plain explanations of their labs. Together with your family and primary care doctor, we build a calm, practical plan that fits daily life.”
             </blockquote>
@@ -325,9 +309,9 @@
     <section class="section-essentials" id="forms">
       <div class="section-wrap">
         <div class="section-head text-center">
-          <span class="eyebrow-gold" data-i18n="forms_eyebrow">Simple Visit Prep</span>
-          <h2 data-i18n="forms_title">Patient Guide, Insurance &amp; Forms</h2>
-          <p data-i18n="forms_sub">Clear visit details and all nine downloadable Microsoft Word forms ready before you arrive.</p>
+          <span class="eyebrow-gold">Simple Visit Prep</span>
+          <h2>Patient Guide, Insurance &amp; Forms</h2>
+          <p>Clear visit details and all nine downloadable Microsoft Word forms ready before you arrive.</p>
         </div>
 
         <!-- Clean 3-Tab Guide -->
@@ -420,7 +404,7 @@
         <div class="closing-cta">
           <div>
             <span class="eyebrow-gold">Orange Park Primary Clinic</span>
-            <h3 data-i18n="cta_headline">Ready for Calm, Unhurried Kidney Care?</h3>
+            <h3>Ready for Calm, Unhurried Kidney Care?</h3>
             <p>Speak with our scheduling desk Monday–Thursday (8 AM–5 PM) or send an appointment request straight to our office.</p>
           </div>
           <div class="closing-cta-actions">
@@ -472,7 +456,7 @@
 
           <div class="contact-form-card">
             <span class="eyebrow-gold">Direct Message</span>
-            <h3 data-i18n="form_heading">Send Our Office a Note</h3>
+            <h3>Send Our Office a Note</h3>
             <p class="form-sub">Questions about insurance, directions, or senior residence referrals? Our front desk receives messages directly via email.</p>
 
             <form id="contactForm" onsubmit="handleContactSubmit(event)">
