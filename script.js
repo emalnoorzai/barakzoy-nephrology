@@ -1,6 +1,6 @@
 /* =========================================================
    BARAKZOY NEPHROLOGY — FAST 2.5D SHOWCASE ENGINE
-   Prioritized Slide-1 load · Smooth Touch Swipe · 60fps
+   English Only · Outer-Edge Accents · Smooth Swipe · 60fps
    ========================================================= */
 
 const WEB3FORMS_ACCESS_KEY = "93906356-d140-4887-b55a-02d0bb27b6b1";
@@ -118,56 +118,52 @@ const SLIDES = [
   }
 ];
 
+// Subtle outer-edge accents for wide desktop viewports only (never overlap center cutout)
 function buildFloatingAccents(theme, accent) {
   const configs = {
     ckd: {
       bg: [
-        { pos: "top:12%;left:14%;width:84px;", dur: "8s", delay: "0s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="34" fill="${accent}" fill-opacity="0.26"/><circle cx="50" cy="50" r="46" stroke="${accent}" stroke-opacity="0.4" stroke-width="1.2"/></svg>` },
-        { pos: "bottom:16%;right:14%;width:96px;", dur: "9s", delay: "-3s", svg: `<svg viewBox="0 0 120 120" fill="none"><path d="M60 12C35 45 26 68 60 104C94 68 85 45 60 12Z" fill="#97B7A7" fill-opacity="0.3"/></svg>` }
+        { pos: "top:14%;left:3%;width:78px;", dur: "8s", delay: "0s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="34" fill="${accent}" fill-opacity="0.24"/><circle cx="50" cy="50" r="46" stroke="${accent}" stroke-opacity="0.38" stroke-width="1.2"/></svg>` },
+        { pos: "bottom:18%;right:3%;width:84px;", dur: "9s", delay: "-3s", svg: `<svg viewBox="0 0 120 120" fill="none"><path d="M60 12C35 45 26 68 60 104C94 68 85 45 60 12Z" fill="#97B7A7" fill-opacity="0.28"/></svg>` }
       ],
       fg: [
-        { pos: "top:10%;right:14%;width:110px;", dur: "7.5s", delay: "-1s", svg: `<svg viewBox="0 0 140 140" fill="none"><path d="M18 112 C42 74, 86 68, 122 24" stroke="${accent}" stroke-width="2" stroke-opacity="0.65"/><path d="M64 74 C76 52, 92 46, 118 46" stroke="${accent}" stroke-width="1.4" stroke-opacity="0.5"/><circle cx="122" cy="24" r="6" fill="#DCEBE7" fill-opacity="0.8"/><circle cx="118" cy="46" r="4" fill="${accent}" fill-opacity="0.85"/></svg>` },
-        { pos: "bottom:12%;left:16%;width:88px;", dur: "6.8s", delay: "-2.5s", svg: `<svg viewBox="0 0 100 100" fill="none"><path d="M50 10 C68 38, 76 56, 50 86 C24 56, 32 38, 50 10Z" fill="#82B2A0" fill-opacity="0.36" stroke="${accent}" stroke-width="1.5" stroke-opacity="0.7"/></svg>` }
+        { pos: "top:12%;right:3%;width:88px;", dur: "7.5s", delay: "-1s", svg: `<svg viewBox="0 0 140 140" fill="none"><path d="M18 112 C42 74, 86 68, 122 24" stroke="${accent}" stroke-width="2" stroke-opacity="0.6"/><circle cx="122" cy="24" r="6" fill="#DCEBE7" fill-opacity="0.75"/></svg>` }
       ]
     },
     hypertension: {
       bg: [
-        { pos: "top:14%;right:16%;width:105px;", dur: "9s", delay: "-1s", svg: `<svg viewBox="0 0 120 120" fill="none"><circle cx="60" cy="60" r="46" stroke="${accent}" stroke-width="1.5" stroke-dasharray="4 6" stroke-opacity="0.55"/><circle cx="60" cy="60" r="28" stroke="#FAF5EC" stroke-width="1" stroke-opacity="0.3"/></svg>` },
-        { pos: "bottom:16%;left:16%;width:82px;", dur: "7.5s", delay: "-4s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="38" fill="${accent}" fill-opacity="0.18"/></svg>` }
+        { pos: "top:15%;right:3%;width:90px;", dur: "9s", delay: "-1s", svg: `<svg viewBox="0 0 120 120" fill="none"><circle cx="60" cy="60" r="46" stroke="${accent}" stroke-width="1.5" stroke-dasharray="4 6" stroke-opacity="0.5"/></svg>` },
+        { pos: "bottom:18%;left:3%;width:74px;", dur: "7.5s", delay: "-4s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="38" fill="${accent}" fill-opacity="0.16"/></svg>` }
       ],
       fg: [
-        { pos: "top:12%;left:16%;width:120px;", dur: "7s", delay: "-0.8s", svg: `<svg viewBox="0 0 140 140" fill="none"><path d="M18 96 A58 58 0 0 1 116 32" stroke="${accent}" stroke-width="2" stroke-opacity="0.72"/><line x1="68" y1="22" x2="68" y2="32" stroke="${accent}" stroke-width="2"/><line x1="94" y1="26" x2="90" y2="35" stroke="${accent}" stroke-width="1.6"/><line x1="42" y1="30" x2="47" y2="38" stroke="${accent}" stroke-width="1.6"/></svg>` },
-        { pos: "bottom:12%;right:14%;width:104px;", dur: "6.4s", delay: "-2s", svg: `<svg viewBox="0 0 140 60" fill="none"><path d="M4 32 H34 L48 12 L64 48 L78 24 L92 32 H136" stroke="${accent}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.78"/></svg>` }
+        { pos: "bottom:16%;right:3%;width:92px;", dur: "6.4s", delay: "-2s", svg: `<svg viewBox="0 0 140 60" fill="none"><path d="M4 32 H34 L48 12 L64 48 L78 24 L92 32 H136" stroke="${accent}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.65"/></svg>` }
       ]
     },
     diabetic: {
       bg: [
-        { pos: "top:14%;left:16%;width:100px;", dur: "8.5s", delay: "-1.5s", svg: `<svg viewBox="0 0 120 120" fill="none"><path d="M22 96 C26 42, 62 20, 98 24 C92 66, 68 94, 22 96Z" fill="${accent}" fill-opacity="0.24"/></svg>` },
-        { pos: "bottom:16%;right:15%;width:72px;", dur: "7.2s", delay: "-3.5s", svg: `<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="24" fill="#FAF5EC" fill-opacity="0.24"/></svg>` }
+        { pos: "top:15%;left:3%;width:84px;", dur: "8.5s", delay: "-1.5s", svg: `<svg viewBox="0 0 120 120" fill="none"><path d="M22 96 C26 42, 62 20, 98 24 C92 66, 68 94, 22 96Z" fill="${accent}" fill-opacity="0.22"/></svg>` },
+        { pos: "bottom:18%;right:3%;width:66px;", dur: "7.2s", delay: "-3.5s", svg: `<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="24" fill="#FAF5EC" fill-opacity="0.2"/></svg>` }
       ],
       fg: [
-        { pos: "top:10%;right:14%;width:112px;", dur: "7.4s", delay: "-0.5s", svg: `<svg viewBox="0 0 130 130" fill="none"><path d="M24 106 C30 48, 66 24, 108 26 C100 70, 72 98, 24 106Z" stroke="${accent}" stroke-width="1.8" stroke-opacity="0.7"/><path d="M24 106 L94 38" stroke="#DFC38E" stroke-width="1.3" stroke-opacity="0.65"/><circle cx="78" cy="54" r="6" fill="#FAF5EC" fill-opacity="0.6"/></svg>` },
-        { pos: "bottom:14%;left:16%;width:76px;", dur: "6.5s", delay: "-2s", svg: `<svg viewBox="0 0 90 90" fill="none"><circle cx="45" cy="45" r="22" fill="#FAF5EC" fill-opacity="0.22" stroke="${accent}" stroke-width="1.4" stroke-opacity="0.7"/></svg>` }
+        { pos: "top:13%;right:3%;width:86px;", dur: "7.4s", delay: "-0.5s", svg: `<svg viewBox="0 0 130 130" fill="none"><path d="M24 106 C30 48, 66 24, 108 26 C100 70, 72 98, 24 106Z" stroke="${accent}" stroke-width="1.6" stroke-opacity="0.58"/></svg>` }
       ]
     },
     dialysis: {
       bg: [
-        { pos: "top:14%;right:16%;width:110px;", dur: "8.8s", delay: "-1s", svg: `<svg viewBox="0 0 160 80" fill="none"><path d="M16 40 C16 14, 58 14, 80 40 C102 66, 144 66, 144 40 C144 14, 102 14, 80 40 C58 66, 16 66, 16 40Z" stroke="${accent}" stroke-width="2" stroke-opacity="0.45"/></svg>` },
-        { pos: "bottom:16%;left:16%;width:84px;", dur: "7.8s", delay: "-3s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="38" cy="42" r="14" fill="#97C1C4" fill-opacity="0.3"/><circle cx="66" cy="58" r="20" fill="${accent}" fill-opacity="0.2"/></svg>` }
+        { pos: "top:15%;right:3%;width:92px;", dur: "8.8s", delay: "-1s", svg: `<svg viewBox="0 0 160 80" fill="none"><path d="M16 40 C16 14, 58 14, 80 40 C102 66, 144 66, 144 40 C144 14, 102 14, 80 40 C58 66, 16 66, 16 40Z" stroke="${accent}" stroke-width="2" stroke-opacity="0.42"/></svg>` },
+        { pos: "bottom:18%;left:3%;width:76px;", dur: "7.8s", delay: "-3s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="38" cy="42" r="14" fill="#97C1C4" fill-opacity="0.28"/><circle cx="66" cy="58" r="20" fill="${accent}" fill-opacity="0.18"/></svg>` }
       ],
       fg: [
-        { pos: "top:12%;left:16%;width:104px;", dur: "7.2s", delay: "-1.2s", svg: `<svg viewBox="0 0 120 120" fill="none"><ellipse cx="60" cy="60" rx="46" ry="22" transform="rotate(-24 60 60)" stroke="${accent}" stroke-width="2.2" stroke-opacity="0.72"/><circle cx="96" cy="42" r="5" fill="#DCEBE7" fill-opacity="0.85"/></svg>` },
-        { pos: "bottom:14%;right:15%;width:90px;", dur: "6.6s", delay: "-2.2s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="28" cy="66" r="7" fill="#97C1C4" fill-opacity="0.65"/><circle cx="52" cy="42" r="12" fill="none" stroke="${accent}" stroke-width="1.8" stroke-opacity="0.75"/><circle cx="76" cy="24" r="5" fill="#FAF5EC" fill-opacity="0.75"/></svg>` }
+        { pos: "bottom:16%;right:3%;width:82px;", dur: "6.6s", delay: "-2.2s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="52" cy="42" r="12" fill="none" stroke="${accent}" stroke-width="1.6" stroke-opacity="0.65"/><circle cx="76" cy="24" r="5" fill="#FAF5EC" fill-opacity="0.65"/></svg>` }
       ]
     },
     electrolyte: {
       bg: [
-        { pos: "top:16%;left:16%;width:92px;", dur: "8.2s", delay: "-1s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="34" fill="${accent}" fill-opacity="0.28"/></svg>` },
-        { pos: "bottom:16%;right:16%;width:100px;", dur: "9.2s", delay: "-3s", svg: `<svg viewBox="0 0 120 120" fill="none"><path d="M14 68 Q60 112 106 42" stroke="#DFC38E" stroke-width="1.6" stroke-opacity="0.45"/></svg>` }
+        { pos: "top:16%;left:3%;width:80px;", dur: "8.2s", delay: "-1s", svg: `<svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="34" fill="${accent}" fill-opacity="0.24"/></svg>` },
+        { pos: "bottom:18%;right:3%;width:86px;", dur: "9.2s", delay: "-3s", svg: `<svg viewBox="0 0 120 120" fill="none"><path d="M14 68 Q60 112 106 42" stroke="#DFC38E" stroke-width="1.5" stroke-opacity="0.42"/></svg>` }
       ],
       fg: [
-        { pos: "top:10%;right:14%;width:112px;", dur: "7.1s", delay: "-0.7s", svg: `<svg viewBox="0 0 130 130" fill="none"><circle cx="65" cy="65" r="42" stroke="#DFC38E" stroke-width="1.8" stroke-opacity="0.7"/><circle cx="65" cy="65" r="14" fill="${accent}" fill-opacity="0.52" stroke="#FAF5EC" stroke-width="1" stroke-opacity="0.5"/></svg>` },
-        { pos: "bottom:14%;left:16%;width:98px;", dur: "6.4s", delay: "-2.1s", svg: `<svg viewBox="0 0 120 80" fill="none"><path d="M12 22 Q60 76 108 26" stroke="#DFC38E" stroke-width="2" stroke-opacity="0.72"/><circle cx="28" cy="36" r="8" fill="${accent}" fill-opacity="0.65"/><circle cx="94" cy="36" r="6" fill="#DFC38E" fill-opacity="0.8"/></svg>` }
+        { pos: "top:13%;right:3%;width:86px;", dur: "7.1s", delay: "-0.7s", svg: `<svg viewBox="0 0 130 130" fill="none"><circle cx="65" cy="65" r="42" stroke="#DFC38E" stroke-width="1.6" stroke-opacity="0.6"/><circle cx="65" cy="65" r="12" fill="${accent}" fill-opacity="0.45"/></svg>` }
       ]
     }
   };
@@ -431,7 +427,7 @@ if (!prefersReduced && window.matchMedia("(pointer: fine)").matches) {
     wordParallax.style.transform = `translate3d(${currPX * -14}px, ${currPY * -8}px, 0)`;
     subjectParallax.style.transform = `translate3d(${currPX * 20}px, ${currPY * 14}px, 0)`;
     floatBgLayer.style.transform = `translate3d(${currPX * -22}px, ${currPY * -14}px, 0)`;
-    floatFgLayer.style.transform = `translate3d(${currPX * 38}px, ${currPY * 24}px, 0)`;
+    floatFgLayer.style.transform = `translate3d(${currPX * 32}px, ${currPY * 20}px, 0)`;
     requestAnimationFrame(updateParallax);
   }
   requestAnimationFrame(updateParallax);
@@ -457,110 +453,11 @@ navLinks.querySelectorAll("a").forEach(a => {
 
 function toggleFontSize() {
   document.documentElement.classList.toggle("large-text");
+  const isLarge = document.documentElement.classList.contains("large-text");
   const btn = document.getElementById("fontToggleBtn");
-  btn.textContent = document.documentElement.classList.contains("large-text") ? "A-" : "A+";
-}
-
-// 4-Language Switcher (EN / ES / FR / Persian)
-const originalI18n = {};
-const I18N_MAP = {
-  es: {
-    banner: "<strong>Idioma Español:</strong> Atención cálida y certificada de riñones e hipertensión con el Dr. Ahmad S. Barakzoy en Orange Park, FL · Tel: <strong>(904) 579-3578</strong> · Lun–Jue 8 AM–5 PM.",
-    nav_showcase: "Especialidades",
-    nav_catalog: "Catálogo",
-    nav_physician: "Dr. Barakzoy",
-    nav_forms: "Formularios",
-    nav_contact: "Contacto",
-    nav_cta: "Pedir Cita",
-    lbl_key_metric: "Horario / Detalle",
-    quick_title: "Departamentos",
-    swipe_hint: "Deslizar · ← →",
-    cat_eyebrow: "Nuestras Especialidades",
-    cat_title: "Cuidado Renal y de Presión Arterial",
-    cat_sub: "Seleccione cualquier área para explorarla en la pantalla interactiva superior.",
-    stat_years: "Años de Experiencia",
-    stat_board: "Certificación ABIM",
-    stat_langs: "Idiomas Hablados",
-    stat_hours: "Lun–Jue 8 AM–5 PM",
-    doc_eyebrow: "Filosofía Médica",
-    forms_eyebrow: "Preparación Sencilla",
-    forms_title: "Guía, Seguros y Formularios",
-    forms_sub: "Información clara y nueve formularios descargables en Word.",
-    cta_headline: "¿Listo para un Cuidado Renal Tranquilo?",
-    form_heading: "Envíe un Mensaje a la Oficina"
-  },
-  fr: {
-    banner: "<strong>Langue Française :</strong> Soins néphrologiques et tension artérielle avec le Dr Ahmad S. Barakzoy à Orange Park, FL · Tél : <strong>(904) 579-3578</strong> · Lun–Jeu 8h–17h.",
-    nav_showcase: "Présentation",
-    nav_catalog: "Spécialités",
-    nav_physician: "Dr Barakzoy",
-    nav_forms: "Formulaires",
-    nav_contact: "Contact",
-    nav_cta: "Rendez-vous",
-    lbl_key_metric: "Détail Clé",
-    quick_title: "Départements",
-    swipe_hint: "Glisser · ← →",
-    cat_eyebrow: "Nos Spécialités",
-    cat_title: "Soins Rénaux et Tension Artérielle",
-    cat_sub: "Sélectionnez un domaine pour l'explorer sur la scène interactive ci-dessus.",
-    stat_years: "Ans d'Expérience",
-    stat_board: "Certification ABIM",
-    stat_langs: "Langues Parlées",
-    stat_hours: "Lun–Jeu 8h–17h",
-    doc_eyebrow: "Philosophie Médicale",
-    forms_eyebrow: "Préparation Simple",
-    forms_title: "Guide, Assurances et Formulaires",
-    forms_sub: "Informations claires et neuf formulaires Word téléchargeables.",
-    cta_headline: "Prêt pour des Soins Rénaux Sereins ?",
-    form_heading: "Écrire à Notre Cabinet"
-  },
-  fa: {
-    banner: "<strong>زبان فارسی / دری:</strong> مراقبت صمیمی و تخصصی امراض گرده و فشار خون با داکتر احمد شاه بارکزی · اورنج پارک، فلوریدا · تلفن: <strong>(904) 579-3578</strong> · دوشنبه–پنج‌شنبه ۸ صبح تا ۵ عصر.",
-    nav_showcase: "نمایش ویژه",
-    nav_catalog: "تخصص‌ها",
-    nav_physician: "داکتر بارکزی",
-    nav_forms: "فورم‌ها",
-    nav_contact: "تماس",
-    nav_cta: "گرفتن نوبت",
-    lbl_key_metric: "جزئیات کلیدی",
-    quick_title: "بخش‌های درمانی",
-    swipe_hint: "بکشید · ← →",
-    cat_eyebrow: "تخصص‌های ما",
-    cat_title: "مراقبت تخصصی گرده و فشار خون",
-    cat_sub: "روی هر بخش کلیک کنید تا در صحنه اصلی بالا نمایش داده شود.",
-    stat_years: "سال تجربه طبی",
-    stat_board: "بورد تخصصی ABIM",
-    stat_langs: "زبان‌های قابل صحبت",
-    stat_hours: "دوشنبه–پنج‌شنبه ۸–۵",
-    doc_eyebrow: "فلسفه پزشکی",
-    forms_eyebrow: "آمادگی آسان",
-    forms_title: "راهنمای بیماران، بیمه و فورم‌ها",
-    forms_sub: "اطلاعات شفاف و ۹ فورم قابل دانلود مایکروسافت ورد.",
-    cta_headline: "آماده برای مراقبت آرام و مطمئن از گرده‌ها؟",
-    form_heading: "ارسال پیام به دفتر کلینیک"
-  }
-};
-
-function changeSiteLanguage(lang, btn) {
-  document.querySelectorAll(".lang-btn").forEach(b => b.classList.remove("active"));
-  if (btn) btn.classList.add("active");
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "fa" ? "rtl" : "ltr";
-
-  const banner = document.getElementById("langBanner");
-  const bannerText = document.getElementById("langBannerText");
-  if (lang === "en") {
-    banner.style.display = "none";
-  } else {
-    banner.style.display = "block";
-    bannerText.innerHTML = I18N_MAP[lang].banner;
-  }
-
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.getAttribute("data-i18n");
-    if (!originalI18n[key]) originalI18n[key] = el.textContent;
-    el.textContent = lang === "en" ? originalI18n[key] : (I18N_MAP[lang][key] || originalI18n[key]);
-  });
+  const mBtn = document.getElementById("mobileFontBtn");
+  if (btn) btn.textContent = isLarge ? "A-" : "A+";
+  if (mBtn) mBtn.textContent = isLarge ? "A- Standard Text" : "A+ Larger Text";
 }
 
 function switchTab(id, btn) {
