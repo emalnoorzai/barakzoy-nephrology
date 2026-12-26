@@ -1,32 +1,29 @@
 /* =========================================================
    BARAKZOY NEPHROLOGY — COHESIVE 2.5D WARM EDITORIAL SHOWCASE
-   Unified Hero-Style Atmospheric Backdrop · Fast Paint · 60fps
+   Mobile-First Poster Stage · Native Dark Color-Scheme · 60fps
    ========================================================= */
 
 :root {
+  color-scheme: dark;
+
   /* Dynamic active slide palette (updated smoothly via JS) */
   --theme-primary: #1C332F;
   --theme-secondary: #12211E;
   --theme-accent: #C9A769;
   --theme-text: #FAF5EC;
-  --theme-muted: rgba(250, 245, 236, 0.78);
-  --theme-glow: rgba(151, 183, 167, 0.24);
-  --theme-glow-2: rgba(201, 167, 105, 0.16);
+  --theme-muted: rgba(250, 245, 236, 0.8);
+  --theme-glow: rgba(151, 183, 167, 0.28);
+  --theme-glow-2: rgba(201, 167, 105, 0.18);
 
-  /* Unified Deep Warm Surface Tokens (Matches Upper Stage) */
+  /* Unified Deep Warm Surface Tokens */
   --bg-deep: #111A18;
-  --bg-pine: #172724;
-  --bg-charcoal: #171A18;
-  --bg-espresso: #21201C;
   --glass-bg: rgba(250, 245, 236, 0.055);
   --glass-bg-hover: rgba(250, 245, 236, 0.095);
   --glass-border: rgba(223, 195, 142, 0.2);
   --glass-border-strong: rgba(223, 195, 142, 0.42);
   --ivory: #FAF5EC;
-  --ivory-soft: rgba(250, 245, 236, 0.8);
-  --ivory-muted: rgba(250, 245, 236, 0.65);
-  --sage: #1F6E68;
-  --sage-dark: #16544F;
+  --ivory-soft: rgba(250, 245, 236, 0.82);
+  --ivory-muted: rgba(250, 245, 236, 0.66);
   --gold: #C9A769;
   --gold-light: #DFC38E;
 
@@ -44,6 +41,7 @@ html {
   scroll-behavior: smooth;
   font-size: 16.5px;
   background: var(--bg-deep);
+  overflow-x: hidden;
 }
 
 html.large-text {
@@ -182,7 +180,7 @@ button {
 }
 
 /* =========================================================
-   MINIMAL TOP NAVBAR
+   MINIMAL TOP NAVBAR (ZERO OVERFLOW ON DESKTOP & MOBILE)
    ========================================================= */
 .navbar {
   position: fixed;
@@ -190,8 +188,7 @@ button {
   left: 0;
   right: 0;
   z-index: 500;
-  height: 76px;
-  background: rgba(16, 22, 20, 0.46);
+  background: rgba(16, 22, 20, 0.56);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(250, 245, 236, 0.12);
@@ -199,13 +196,13 @@ button {
 }
 
 .navbar.scrolled {
-  background: rgba(16, 22, 20, 0.94);
+  background: rgba(16, 22, 20, 0.96);
   border-bottom-color: rgba(223, 195, 142, 0.24);
 }
 
 .nav-inner {
   max-width: 1380px;
-  height: 100%;
+  min-height: 76px;
   margin: 0 auto;
   padding: 0 26px;
   display: flex;
@@ -235,6 +232,7 @@ button {
   align-items: center;
   justify-content: center;
   background: rgba(255, 255, 255, 0.05);
+  flex-shrink: 0;
 }
 
 .brand-emblem.small {
@@ -253,6 +251,7 @@ button {
   font-family: 'Lora', serif;
   font-weight: 700;
   font-size: 0.98rem;
+  white-space: nowrap;
 }
 
 .brand-sub {
@@ -264,13 +263,15 @@ button {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 20px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .nav-link {
   font-size: 0.84rem;
   font-weight: 500;
-  color: rgba(250, 245, 236, 0.82);
+  color: rgba(250, 245, 236, 0.84);
   transition: color 0.2s ease;
   white-space: nowrap;
 }
@@ -279,7 +280,8 @@ button {
   color: var(--gold-light);
 }
 
-.nav-controls {
+.nav-utility-group,
+.nav-cta-group {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -297,10 +299,10 @@ button {
 .lang-btn {
   background: transparent;
   border: none;
-  color: rgba(250, 245, 236, 0.78);
-  font-size: 0.7rem;
+  color: rgba(250, 245, 236, 0.8);
+  font-size: 0.72rem;
   font-weight: 700;
-  padding: 4px 8px;
+  padding: 4px 9px;
   border-radius: 999px;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -344,30 +346,26 @@ button {
   display: none;
   flex-direction: column;
   gap: 5px;
-  background: none;
-  border: none;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(250, 245, 236, 0.2);
+  border-radius: 9px;
   cursor: pointer;
-  padding: 4px;
+  padding: 8px 7px;
 }
 
 .mobile-menu-btn span {
-  width: 23px;
+  width: 20px;
   height: 2px;
   background: var(--ivory);
   border-radius: 2px;
 }
 
 .lang-banner {
-  position: fixed;
-  top: 76px;
-  left: 0;
-  right: 0;
-  z-index: 490;
-  background: rgba(26, 36, 33, 0.96);
+  background: rgba(22, 34, 30, 0.96);
   color: var(--ivory);
-  border-bottom: 1px solid rgba(223, 195, 142, 0.3);
-  padding: 8px 0;
-  font-size: 0.82rem;
+  border-top: 1px solid rgba(223, 195, 142, 0.24);
+  padding: 7px 0;
+  font-size: 0.8rem;
 }
 
 .lang-banner-inner {
@@ -383,13 +381,14 @@ button {
   border: none;
   border-radius: 999px;
   padding: 3px 12px;
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   font-weight: 700;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 /* =========================================================
-   FULL-SCREEN 2.5D HERO STAGE (100vh)
+   FULL-SCREEN 2.5D HERO STAGE (DESKTOP 100vh)
    ========================================================= */
 .hero-stage {
   position: relative;
@@ -497,7 +496,7 @@ button {
   letter-spacing: -0.03em;
   text-transform: uppercase;
   white-space: nowrap;
-  color: rgba(250, 245, 236, 0.09);
+  color: rgba(250, 245, 236, 0.1);
   line-height: 0.9;
   transform: translateY(-2%);
   will-change: transform, opacity, clip-path;
@@ -1015,7 +1014,7 @@ button {
 }
 
 /* =========================================================
-   SECTION A: CATALOG GRID (UNIFIED HERO ATMOSPHERIC BACKDROP)
+   SECTION A: CATALOG GRID (UNIFIED ATMOSPHERIC BACKDROP)
    ========================================================= */
 .section-catalog {
   position: relative;
@@ -1349,7 +1348,7 @@ button {
 }
 
 /* =========================================================
-   SECTION C: PATIENT ESSENTIALS & 9 FORMS (HERO-STYLE BACKDROP)
+   SECTION C: PATIENT ESSENTIALS & 9 FORMS
    ========================================================= */
 .section-essentials {
   position: relative;
@@ -1596,7 +1595,7 @@ button {
 }
 
 /* =========================================================
-   CONTACT & LOCATION (MATCHING HERO ATMOSPHERIC BACKDROP)
+   CONTACT & LOCATION
    ========================================================= */
 .section-contact {
   position: relative;
@@ -1824,7 +1823,7 @@ input:focus, select:focus, textarea:focus {
 }
 
 /* =========================================================
-   MODALS (MATCHING DARK ATMOSPHERIC GLASS)
+   MODALS
    ========================================================= */
 .modal-backdrop {
   position: fixed;
@@ -1876,45 +1875,99 @@ input:focus, select:focus, textarea:focus {
 }
 
 /* =========================================================
-   RESPONSIVE LAYOUT
+   TABLET & MOBILE POSTER LAYOUT (ZERO CLIPPING / ZERO OVERLAP)
    ========================================================= */
 @media (max-width: 1120px) {
+  .nav-inner {
+    flex-wrap: wrap;
+    min-height: auto;
+    padding: 10px 16px 8px;
+    row-gap: 8px;
+    column-gap: 10px;
+  }
+
+  .brand { order: 1; }
+  .nav-cta-group { order: 2; margin-left: auto; }
+  .nav-utility-group {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 7px;
+    border-top: 1px solid rgba(250, 245, 236, 0.1);
+  }
+
   .nav-links {
     display: none;
     position: absolute;
-    top: 76px;
+    top: 100%;
     left: 0;
     right: 0;
     background: rgba(16, 22, 20, 0.98);
     flex-direction: column;
     align-items: flex-start;
-    padding: 20px 26px;
-    gap: 16px;
+    padding: 18px 20px;
+    gap: 14px;
     border-bottom: 1px solid rgba(223, 195, 142, 0.25);
+    margin: 0;
   }
   .nav-links.open { display: flex; }
   .mobile-menu-btn { display: flex; }
-  .right-panel { display: none; }
+
+  .right-panel,
+  .center-spacer { display: none; }
+
+  /* Dedicated unobstructed 2.5D poster showcase zone at top */
+  .hero-stage {
+    height: auto;
+    min-height: 100svh;
+    max-height: none;
+  }
+
+  .layer-word,
+  .layer-subject,
+  .layer-float-bg,
+  .layer-float-fg {
+    top: 106px;
+    bottom: auto;
+    height: 300px;
+    padding: 0;
+  }
+
+  .oversized-word {
+    font-size: clamp(3.6rem, 16vw, 7.5rem);
+    color: rgba(250, 245, 236, 0.11);
+  }
+
+  .hero-subject-img {
+    width: min(68vw, 290px);
+    height: 270px;
+  }
+
+  .layer-ui {
+    height: auto;
+    min-height: 100svh;
+    max-height: none;
+    padding: 416px 20px 28px;
+  }
+
   .ui-grid {
     grid-template-columns: 1fr;
-    align-items: end;
-    padding-bottom: 10px;
+    align-items: start;
+    flex: 0 0 auto;
+    margin-bottom: 24px;
   }
-  .center-spacer { display: none; }
-  .hero-subject-img {
-    width: min(72vw, 390px);
-    height: min(44vh, 390px);
-  }
-  .layer-subject {
-    align-items: flex-start;
-    padding-top: 96px;
-  }
+
   .left-panel {
-    max-width: 560px;
-    background: linear-gradient(180deg, transparent 0%, rgba(14, 19, 17, 0.78) 22%);
-    padding: 18px;
-    border-radius: 16px;
+    max-width: 100%;
+    background: rgba(14, 21, 19, 0.56);
+    border: 1px solid rgba(223, 195, 142, 0.18);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 18px;
+    text-shadow: none;
   }
+
   .cred-strip { grid-template-columns: repeat(2, 1fr); }
   .editorial-layout, .warm-two-col, .contact-grid, .footer-grid, .editorial-pillars {
     grid-template-columns: 1fr;
@@ -1922,16 +1975,94 @@ input:focus, select:focus, textarea:focus {
   .forms-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (max-width: 720px) {
-  .brand-sub, .a11y-btn, .swipe-hint { display: none; }
-  .hero-stage { height: auto; min-height: 100svh; max-height: none; }
-  .layer-ui { min-height: 100svh; max-height: none; padding: 88px 18px 22px; }
-  .oversized-word { font-size: 4.5rem; }
-  .bottom-nav { grid-template-columns: 1fr; justify-items: center; }
-  .bottom-left { justify-content: center; }
-  .thumb-btn { width: 42px; height: 42px; }
+@media (max-width: 640px) {
+  .brand-emblem { width: 34px; height: 34px; font-size: 0.82rem; border-radius: 9px; }
+  .brand-title { font-size: 0.9rem; }
+  .brand-sub { display: none; }
+  .btn-nav-cta { padding: 7px 13px; font-size: 0.76rem; }
+  .lang-btn { padding: 4px 8px; font-size: 0.72rem; }
+  .a11y-btn { padding: 4px 9px; font-size: 0.72rem; }
+
+  .layer-word,
+  .layer-subject,
+  .layer-float-bg,
+  .layer-float-fg {
+    top: 100px;
+    height: 246px;
+  }
+
+  .oversized-word {
+    font-size: clamp(3.1rem, 17.5vw, 4.6rem);
+  }
+
+  .hero-subject-img {
+    width: min(64vw, 235px);
+    height: 222px;
+  }
+
+  .layer-ui {
+    padding: 356px 16px 26px;
+  }
+
+  .info-headline {
+    font-size: 1.85rem;
+  }
+
+  .info-subhead {
+    font-size: 0.96rem;
+  }
+
+  .info-desc {
+    font-size: 0.88rem;
+  }
+
+  .info-meta-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .btn-primary-stage {
+    width: 100%;
+    text-align: center;
+  }
+
+  .bottom-nav {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 14px;
+    padding-top: 6px;
+  }
+
+  .bottom-left {
+    justify-content: center;
+  }
+
+  .progress-track {
+    width: 120px;
+  }
+
+  .thumb-avatars {
+    gap: 8px;
+  }
+
+  .thumb-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .arrow-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .swipe-hint {
+    display: none;
+  }
+
   .forms-grid, .f-row { grid-template-columns: 1fr; }
-  .closing-cta { padding: 28px 22px; }
+  .closing-cta { padding: 26px 20px; }
+  .contact-form-card { padding: 24px 20px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
