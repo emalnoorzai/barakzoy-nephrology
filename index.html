@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#12211E" />
   <title>Barakzoy Nephrology | Dr. Ahmad S. Barakzoy, M.D., FASN — Orange Park, FL</title>
   <meta name="description" content="Warm, board-certified nephrology and hypertension care for adults and senior residents in Orange Park, Fleming Island, and Jacksonville, FL. Call (904) 579-3578." />
   <meta name="robots" content="index, follow" />
@@ -40,7 +42,7 @@
 </head>
 <body>
 
-  <!-- Fast Preloader Intro (Dismisses as soon as Slide 1 is ready) -->
+  <!-- Fast Preloader Intro -->
   <div class="preloader" id="preloader" aria-label="Loading Barakzoy Nephrology">
     <div class="preloader-orbs" aria-hidden="true">
       <span class="p-orb p-orb-1"></span>
@@ -55,7 +57,7 @@
     </div>
   </div>
 
-  <!-- Minimal Fixed Top Navbar -->
+  <!-- Minimal Fixed Top Navbar (2-Row Zero-Overflow Layout on Mobile) -->
   <header class="navbar" id="navbar">
     <div class="nav-inner">
       <a href="#hero" class="brand" aria-label="Barakzoy Nephrology Home">
@@ -74,7 +76,7 @@
         <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
       </nav>
 
-      <div class="nav-controls">
+      <div class="nav-utility-group">
         <div class="lang-switcher" role="group" aria-label="Select Language">
           <button class="lang-btn active" data-lang="en" onclick="changeSiteLanguage('en', this)">EN</button>
           <button class="lang-btn" data-lang="es" onclick="changeSiteLanguage('es', this)">ES</button>
@@ -82,29 +84,32 @@
           <button class="lang-btn" data-lang="fa" onclick="changeSiteLanguage('fa', this)">فارسی</button>
         </div>
         <button class="a11y-btn" id="fontToggleBtn" onclick="toggleFontSize()" title="Increase Text Size">A+</button>
+      </div>
+
+      <div class="nav-cta-group">
         <button class="btn-nav-cta" onclick="openBookingModal()" data-i18n="nav_cta">Book Visit</button>
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
+
+    <!-- Language Active Notice (Sits neatly directly below navbar) -->
+    <div class="lang-banner" id="langBanner" style="display:none;">
+      <div class="section-wrap lang-banner-inner">
+        <p id="langBannerText"></p>
+        <button class="lang-reset" onclick="changeSiteLanguage('en', document.querySelector('.lang-btn[data-lang=en]'))">English</button>
+      </div>
+    </div>
   </header>
 
-  <!-- Language Active Notice (Shown for ES, FR, Persian) -->
-  <div class="lang-banner" id="langBanner" style="display:none;">
-    <div class="section-wrap lang-banner-inner">
-      <p id="langBannerText"></p>
-      <button class="lang-reset" onclick="changeSiteLanguage('en', document.querySelector('.lang-btn[data-lang=en]'))">English</button>
-    </div>
-  </div>
-
   <!-- =====================================================
-       FULL-SCREEN 2.5D INTERACTIVE HERO STAGE (100vh)
+       FULL-SCREEN 2.5D INTERACTIVE HERO STAGE
        ===================================================== -->
   <main>
     <section class="hero-stage" id="hero" aria-roledescription="carousel" aria-label="Nephrology Specialties Showcase">
 
-      <!-- Layer 1: Morphing Warm Gradient Background + Atmospheric Glow (Video deferred for speed) -->
+      <!-- Layer 1: Morphing Warm Gradient Background + Atmospheric Glow -->
       <div class="layer-bg" aria-hidden="true">
         <video class="hero-ambient-video" id="heroAmbientVideo" muted loop playsinline preload="none">
           <source data-src="assets/videos/kidney-bg.mp4" type="video/mp4" />
@@ -215,7 +220,7 @@
     </section>
 
     <!-- =====================================================
-         SECTION A: SHOWCASE / CATALOG GRID (MATCHING ATMOSPHERIC BG)
+         SECTION A: SHOWCASE / CATALOG GRID
          ===================================================== -->
     <section class="section-catalog" id="catalog">
       <div class="marquee-backdrop" aria-hidden="true">
@@ -426,7 +431,7 @@
       </div>
     </section>
 
-    <!-- Contact & Location Split (Matching Hero Atmospheric Background) -->
+    <!-- Contact & Location Split -->
     <section class="section-contact" id="contact">
       <div class="section-wrap">
         <div class="contact-grid">
