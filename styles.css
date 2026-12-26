@@ -1,6 +1,6 @@
 /* =========================================================
    BARAKZOY NEPHROLOGY — COHESIVE 2.5D WARM EDITORIAL SHOWCASE
-   Zero Overlapping Elements · Single-Row Mobile Nav · 60fps
+   Responsive Corner-Framed Floating Accents · Single-Row Nav
    ========================================================= */
 
 :root {
@@ -477,6 +477,9 @@ button {
   clip-path: inset(0 0 0 25%);
 }
 
+/* =========================================================
+   2.5D FLOATING DESIGN PATTERNS (DESKTOP + MOBILE SLOTS)
+   ========================================================= */
 .layer-float-bg,
 .layer-float-fg {
   position: absolute;
@@ -494,9 +497,10 @@ button {
   transition: opacity 0.65s var(--ease-editorial), transform 0.75s var(--ease-editorial);
 }
 
+.float-item.is-entering,
 .float-item.is-leaving {
   opacity: 0 !important;
-  transform: scale(0.84) translateY(20px) !important;
+  transform: scale(0.84) translateY(18px) !important;
 }
 
 .float-inner {
@@ -504,20 +508,32 @@ button {
   animation-delay: var(--float-delay, 0s);
 }
 
+.float-inner svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 @keyframes gentleFloat {
-  from { transform: translate3d(0, -10px, 0) rotate(-3deg); }
-  to { transform: translate3d(0, 12px, 0) rotate(3deg); }
+  from { transform: translate3d(0, -8px, 0) rotate(-3deg); }
+  to { transform: translate3d(0, 10px, 0) rotate(3deg); }
 }
 
 .layer-float-bg .float-item {
-  filter: blur(4px);
-  opacity: 0.34;
+  filter: blur(3.5px);
+  opacity: 0.44;
 }
 
 .layer-float-fg .float-item {
-  filter: drop-shadow(0 16px 24px rgba(0, 0, 0, 0.26));
-  opacity: 0.6;
+  filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.28));
+  opacity: 0.86;
 }
+
+/* Desktop framing around the central 3D cutout (clear of left & right UI) */
+.slot-bg-1 { top: 14%; left: 31%; width: 96px; }
+.slot-bg-2 { bottom: 20%; right: 24%; width: 108px; }
+.slot-fg-1 { top: 13%; right: 24%; width: 122px; }
+.slot-fg-2 { bottom: 18%; left: 32%; width: 102px; }
 
 .layer-subject {
   position: absolute;
@@ -1833,16 +1849,8 @@ input:focus, select:focus, textarea:focus {
 }
 
 /* =========================================================
-   TABLET & MOBILE LAYOUT (CLEAN, ZERO OVERLAP)
+   TABLET & MOBILE LAYOUT (PATTERNS KEPT & FRAMED IN 4 CORNERS)
    ========================================================= */
-@media (max-width: 1180px) {
-  /* Remove floating shapes below desktop width so nothing touches the 3D artwork */
-  .layer-float-bg,
-  .layer-float-fg {
-    display: none;
-  }
-}
-
 @media (max-width: 1120px) {
   .navbar {
     height: 66px;
@@ -1879,14 +1887,21 @@ input:focus, select:focus, textarea:focus {
     max-height: none;
   }
 
-  /* Clean dedicated visual stage below the 66px navbar */
+  /* Dedicated visual stage below navbar — all 4 patterns hug outer corners */
   .layer-word,
-  .layer-subject {
+  .layer-subject,
+  .layer-float-bg,
+  .layer-float-fg {
     top: 76px;
     bottom: auto;
     height: 270px;
     padding: 0;
   }
+
+  .slot-bg-1 { top: 10px; left: 6%; width: 68px; }
+  .slot-fg-1 { top: 8px; right: 6%; width: 76px; }
+  .slot-fg-2 { bottom: 10px; left: 6%; width: 70px; }
+  .slot-bg-2 { bottom: 10px; right: 6%; width: 68px; }
 
   .oversized-word {
     font-size: clamp(3.6rem, 16vw, 7.2rem);
@@ -1894,11 +1909,10 @@ input:focus, select:focus, textarea:focus {
   }
 
   .hero-subject-img {
-    width: min(68vw, 270px);
-    height: 245px;
+    width: min(62vw, 250px);
+    height: 230px;
   }
 
-  /* Info card starts cleanly below the visual stage with 16px breathing room */
   .layer-ui {
     height: auto;
     min-height: 100svh;
@@ -1937,36 +1951,45 @@ input:focus, select:focus, textarea:focus {
   .brand-sub, .a11y-btn, .swipe-hint { display: none; }
   .btn-nav-cta { padding: 7px 14px; font-size: 0.78rem; }
 
+  /* Phone poster zone: sculpture centered, 4 design patterns cleanly framed in corners */
   .layer-word,
-  .layer-subject {
-    top: 74px;
-    height: 220px;
+  .layer-subject,
+  .layer-float-bg,
+  .layer-float-fg {
+    top: 72px;
+    height: 232px;
   }
+
+  .layer-float-bg .float-item {
+    filter: blur(2.5px);
+    opacity: 0.42;
+  }
+
+  .layer-float-fg .float-item {
+    opacity: 0.78;
+  }
+
+  .slot-bg-1 { top: 8px; left: 4%; width: 52px; }
+  .slot-fg-1 { top: 6px; right: 4%; width: 58px; }
+  .slot-fg-2 { bottom: 8px; left: 4%; width: 54px; }
+  .slot-bg-2 { bottom: 8px; right: 4%; width: 52px; }
 
   .oversized-word {
     font-size: clamp(3rem, 17vw, 4.4rem);
   }
 
   .hero-subject-img {
-    width: min(62vw, 215px);
-    height: 202px;
+    width: min(56vw, 196px);
+    height: 186px;
   }
 
   .layer-ui {
-    padding: 308px 16px 26px;
+    padding: 316px 16px 26px;
   }
 
-  .info-headline {
-    font-size: 1.85rem;
-  }
-
-  .info-subhead {
-    font-size: 0.96rem;
-  }
-
-  .info-desc {
-    font-size: 0.88rem;
-  }
+  .info-headline { font-size: 1.85rem; }
+  .info-subhead { font-size: 0.96rem; }
+  .info-desc { font-size: 0.88rem; }
 
   .info-meta-row {
     flex-direction: column;
