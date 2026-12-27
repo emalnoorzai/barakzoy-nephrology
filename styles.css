@@ -634,7 +634,7 @@ button {
 .ui-grid {
   flex: 1;
   display: grid;
-  grid-template-columns: minmax(290px, 385px) 1fr minmax(230px, 270px);
+  grid-template-columns: minmax(290px, 395px) 1fr minmax(230px, 270px);
   align-items: center;
   gap: 24px;
 }
@@ -647,7 +647,7 @@ button {
 }
 
 .left-panel {
-  max-width: 390px;
+  max-width: 400px;
   text-shadow: 0 2px 16px rgba(0, 0, 0, 0.28);
 }
 
@@ -736,7 +736,7 @@ button {
 
 .info-metric strong {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   color: var(--theme-text);
 }
 
@@ -1033,7 +1033,7 @@ button {
 .section-head {
   position: relative;
   z-index: 2;
-  max-width: 680px;
+  max-width: 720px;
   margin: 0 auto 66px;
 }
 
@@ -1132,6 +1132,7 @@ button {
 .cat-metric {
   font-size: 0.75rem;
   font-weight: 700;
+  line-height: 1.48;
   color: var(--gold-light);
   padding-top: 10px;
   border-top: 1px solid rgba(250, 245, 236, 0.15);
@@ -1200,7 +1201,7 @@ button {
   display: grid;
   grid-template-columns: 0.74fr 1.26fr;
   gap: 44px;
-  align-items: center;
+  align-items: start;
 }
 
 .editorial-portrait {
@@ -1279,17 +1280,22 @@ button {
 .editorial-quote {
   font-family: 'Lora', serif;
   font-style: italic;
-  font-size: clamp(1.35rem, 2.3vw, 1.85rem);
-  line-height: 1.45;
+  font-size: clamp(1.04rem, 1.4vw, 1.22rem);
+  line-height: 1.68;
   color: var(--ivory);
-  margin-bottom: 14px;
+  border-left: 3px solid var(--gold-light);
+  padding-left: 20px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
 
 .editorial-cite {
   font-size: 0.88rem;
   color: var(--gold-light);
   font-weight: 600;
-  margin-bottom: 30px;
+  margin-bottom: 28px;
 }
 
 .editorial-pillars {
@@ -1322,7 +1328,7 @@ button {
 }
 
 /* =========================================================
-   SECTION C: PATIENT ESSENTIALS & 9 FORMS
+   SECTION C: PATIENT ESSENTIALS & 8 FORMS
    ========================================================= */
 .section-essentials {
   position: relative;
@@ -1459,9 +1465,10 @@ button {
   color: var(--gold-light);
 }
 
+/* 2 clean even rows of 4 on desktop for the 8 forms */
 .forms-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 16px;
   margin-bottom: 50px;
 }
@@ -1498,7 +1505,7 @@ button {
 }
 
 .form-tile h4 {
-  font-size: 1rem;
+  font-size: 0.98rem;
   color: var(--ivory);
   margin-bottom: 4px;
 }
@@ -1766,7 +1773,7 @@ input:focus, select:focus, textarea:focus {
   margin-bottom: 10px;
 }
 
-.footer-tag { color: var(--gold-light); font-size: 0.84rem; margin-bottom: 6px; }
+.footer-tag { color: var(--gold-light); font-size: 0.86rem; font-weight: 600; margin-bottom: 6px; }
 .footer-addr { font-size: 0.84rem; line-height: 1.7; }
 
 .footer h5 { color: var(--ivory); font-size: 0.95rem; margin-bottom: 12px; }
@@ -1887,7 +1894,6 @@ input:focus, select:focus, textarea:focus {
     max-height: none;
   }
 
-  /* Dedicated visual stage below navbar — all 4 patterns hug outer corners */
   .layer-word,
   .layer-subject,
   .layer-float-bg,
@@ -1951,7 +1957,6 @@ input:focus, select:focus, textarea:focus {
   .brand-sub, .a11y-btn, .swipe-hint { display: none; }
   .btn-nav-cta { padding: 7px 14px; font-size: 0.78rem; }
 
-  /* Phone poster zone: sculpture centered, 4 design patterns cleanly framed in corners */
   .layer-word,
   .layer-subject,
   .layer-float-bg,
