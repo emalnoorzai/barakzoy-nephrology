@@ -10,18 +10,20 @@ const SLIDES = [
     id: "ckd",
     index: "01",
     eyebrow: "01 · RENAL PRESERVATION",
-    shortName: "Kidney Disease (CKD)",
+    shortName: "Chronic Kidney Disease (CKD)",
+    cardTitle: "Chronic Kidney Disease (CKD)",
     word: "PRESERVE",
     primary: "#1C332F",
     secondary: "#12211E",
     accent: "#C9A769",
     glow: "rgba(130, 178, 160, 0.30)",
     glow2: "rgba(201, 167, 105, 0.18)",
-    headline: "Protecting Every Stage Gently",
+    headline: "Chronic Kidney Disease (CKD)",
     subhead: "Calm, proactive guidance for lasting kidney function",
     desc: "Unhurried monitoring of eGFR, creatinine, and urine protein with a personalized care plan coordinated alongside your family and primary doctor.",
     pills: ["Stages 1–5 CKD", "Lab Clarity", "Medicare Accepted"],
-    metric: "Mon–Thu · 8 AM–5 PM",
+    metric: "20+ Years of Experience · Mon–Thu",
+    cardMetric: "20+ Years of Experience · Mon–Thu",
     cta: "Book Kidney Visit",
     heroImg: "assets/item-01-ckd-hero.png",
     cardSummary: "Early detection and gentle monitoring to preserve remaining kidney function at every stage.",
@@ -32,18 +34,20 @@ const SLIDES = [
     id: "hypertension",
     index: "02",
     eyebrow: "02 · VASCULAR BALANCE",
-    shortName: "Blood Pressure",
+    shortName: "Hypertension",
+    cardTitle: "Hypertension",
     word: "STEADY",
     primary: "#2E2924",
     secondary: "#1C1916",
     accent: "#D4B47C",
     glow: "rgba(212, 180, 124, 0.24)",
     glow2: "rgba(155, 138, 114, 0.20)",
-    headline: "Calm, Lasting Blood Pressure",
+    headline: "Hypertension",
     subhead: "Precision treatment for resistant & complex hypertension",
     desc: "Gentle medication tuning and practical home monitoring tailored for adults and senior residents to protect the heart, brain, and kidneys.",
     pills: ["Resistant HTN", "Safe Med Tuning", "Senior Friendly"],
-    metric: "20+ Yrs Specialist Care",
+    metric: "20+ Years of Experience",
+    cardMetric: "20+ Years of Experience",
     cta: "Schedule BP Review",
     heroImg: "assets/item-02-hypertension-hero.png",
     cardSummary: "Personalized plans for stubborn or complex high blood pressure without overwhelming side effects.",
@@ -54,21 +58,23 @@ const SLIDES = [
     id: "diabetic",
     index: "03",
     eyebrow: "03 · METABOLIC CARE",
-    shortName: "Diabetic Kidney Care",
+    shortName: "Diabetic Care",
+    cardTitle: "Diabetes Monitoring",
     word: "PROTECT",
     primary: "#353027",
     secondary: "#221E18",
     accent: "#A9C0A6",
     glow: "rgba(169, 192, 166, 0.24)",
     glow2: "rgba(201, 178, 135, 0.16)",
-    headline: "Shielding Diabetic Kidney Health",
+    headline: "Diabetic Care",
     subhead: "Modern kidney protection for Type 1 & Type 2 diabetes",
-    desc: "Coordinated care pairing urine albumin screening, blood pressure targets, and gentle nutrition guidance to keep kidneys resilient long-term.",
+    desc: "Focused care pairing urine albumin screening, blood pressure targets, and gentle nutrition guidance to keep kidneys resilient long-term.",
     pills: ["Type 1 & Type 2", "UACR Screening", "Nutrition Guidance"],
-    metric: "Coordinated With PCP",
+    metric: "20+ Years of Experience",
+    cardMetric: "20+ Years of Experience",
     cta: "Book Diabetes Consult",
     heroImg: "assets/item-03-diabetic-hero.png",
-    cardSummary: "Targeted renal protection and lab reviews designed for patients living with diabetes.",
+    cardSummary: "Targeted renal protection, diabetes monitoring, and lab reviews designed to protect kidney health.",
     useAmbientVideo: false,
     accentTheme: "diabetic"
   },
@@ -77,6 +83,7 @@ const SLIDES = [
     index: "04",
     eyebrow: "04 · CONTINUOUS CARE",
     shortName: "Dialysis & Transplant",
+    cardTitle: "Dialysis",
     word: "CLARITY",
     primary: "#1A3136",
     secondary: "#102024",
@@ -84,13 +91,14 @@ const SLIDES = [
     glow: "rgba(120, 175, 180, 0.26)",
     glow2: "rgba(213, 186, 134, 0.16)",
     headline: "Guided Dialysis & Transplant Care",
-    subhead: "Regular rounding at Northeast Florida dialysis centers",
-    desc: "Direct physician oversight for hemodialysis, home peritoneal dialysis, and post-transplant follow-up across Fresenius and DaVita clinics.",
-    pills: ["Fresenius & DaVita", "Home PD Support", "Transplant Follow-Up"],
-    metric: "4 Local Hospital Systems",
+    subhead: "Treatment provided at Northeast Florida Dialysis Centers",
+    desc: "Direct physician oversight for hemodialysis, home peritoneal dialysis, and post-transplant follow-up across Fresenius Kidney Care (FMC), DaVita, and Innovative Renal Care (IRC).",
+    pills: ["FMC · DaVita · IRC", "Home PD Support", "Transplant Follow-Up"],
+    metric: "Dialysis Clinics: FMC · DaVita · IRC",
+    cardMetric: "Fresenius Kidney Care (FMC) · DaVita Dialysis Centers · Innovative Renal Care (IRC)",
     cta: "Coordinate Care",
     heroImg: "assets/item-04-dialysis-hero.png",
-    cardSummary: "Hands-on physician rounding at regional dialysis units plus pre- and post-transplant follow-up.",
+    cardSummary: "Dedicated dialysis treatment and post-transplant follow-up at Northeast Florida dialysis centers.",
     useAmbientVideo: false,
     accentTheme: "dialysis"
   },
@@ -99,6 +107,7 @@ const SLIDES = [
     index: "05",
     eyebrow: "05 · INTERNAL HARMONY",
     shortName: "Fluid & Electrolytes",
+    cardTitle: "Fluid & Electrolytes",
     word: "BALANCE",
     primary: "#382E28",
     secondary: "#231C18",
@@ -109,7 +118,8 @@ const SLIDES = [
     subhead: "Careful management of edema, sodium & potassium",
     desc: "Thorough review of ankle swelling, electrolyte labs, and every prescription or over-the-counter supplement to keep your body safely balanced.",
     pills: ["Edema Relief", "Potassium & Sodium", "Med Safety Review"],
-    metric: "Ground-Level Suite A",
+    metric: "Safe Medication Dosing",
+    cardMetric: "Safe Medication Dosing",
     cta: "Request Lab Review",
     heroImg: "assets/item-05-electrolyte-hero.png",
     cardSummary: "Calm evaluation of swelling, sodium, potassium, and kidney-safe medication adjustments.",
@@ -233,12 +243,12 @@ function buildControlsAndCatalog() {
   catalogGrid.innerHTML = SLIDES.map((s, i) => `
     <article class="cat-card" style="background: linear-gradient(155deg, ${s.primary} 0%, ${s.secondary} 100%);">
       <div class="cat-cutout-wrap">
-        <img src="${s.heroImg}" alt="${s.shortName}" loading="lazy" decoding="async" onerror="this.style.opacity='0';" />
+        <img src="${s.heroImg}" alt="${s.cardTitle}" loading="lazy" decoding="async" onerror="this.style.opacity='0';" />
       </div>
       <div class="cat-idx">${s.eyebrow}</div>
-      <h3>${s.shortName}</h3>
+      <h3>${s.cardTitle}</h3>
       <p>${s.cardSummary}</p>
-      <div class="cat-metric">${s.metric}</div>
+      <div class="cat-metric">${s.cardMetric}</div>
       <button class="cat-explore-btn" onclick="exploreFromCatalog(${i})">Explore →</button>
     </article>
   `).join("");
@@ -483,8 +493,7 @@ function closeModal(id, event, force = false) {
 
 const LEGAL_CONTENT = {
   privacy: `<h3>Website Privacy Policy &amp; HIPAA</h3><p class="modal-sub">Ahmad S. Barakzoy, M.D., LLC protects your Protected Health Information under HIPAA and Florida law. This site collects only voluntary contact details submitted for scheduling or general questions and never shares visitor data with marketers. Full HIPAA Notice copies are available at our clinic and as Form BN-05.</p>`,
-  terms: `<h3>Terms of Use &amp; Medical Disclaimer</h3><p class="modal-sub">Information on this site is provided for patient convenience and general education and does not establish a physician-patient relationship prior to an evaluation. For medical emergencies, dial 911 immediately.</p>`,
-  gfe: `<h3>Good Faith Estimate Notice (No Surprises Act)</h3><p class="modal-sub">Uninsured or self-pay patients have the right to receive a written Good Faith Estimate detailing expected charges prior to scheduled non-emergency care. Call (904) 579-3578 (Mon–Thu, 8 AM–5 PM) for details.</p>`
+  terms: `<h3>Terms of Use &amp; Medical Disclaimer</h3><p class="modal-sub">Information on this site is provided for patient convenience and general education and does not establish a physician-patient relationship prior to an evaluation. For medical emergencies, dial 911 immediately.</p>`
 };
 
 function openLegalModal(type) {
